@@ -1,0 +1,126 @@
+{
+  "algorithm": "SHA-256",
+  "excludes": "Self, evidence, ignored caches",
+  "files": {
+    "website/docs/phase-7/README.md": {
+      "before": null,
+      "after": "62f850ad47152d2545b9711f41885793b278ceea9cfece24e2f9e43563f644d2"
+    },
+    "website/docs/phase-7/accessibility-devices.md": {
+      "before": null,
+      "after": "922f839dcaf79cb444e47f5ecce7e7af3f70519ddb8a51b2a990c6263d72040f"
+    },
+    "website/docs/phase-7/database.md": {
+      "before": null,
+      "after": "c374d79fe4aac17c5332127533999e70d35fd726d7ee5f8e9f9a814b0d241403"
+    },
+    "website/docs/phase-7/deployment.md": {
+      "before": null,
+      "after": "b347902408d6fa5a1b32c3fc1da038fdf6308fe54cf987079a897fb45bcf73fd"
+    },
+    "website/docs/phase-7/engineering-content-seo.md": {
+      "before": null,
+      "after": "0fa4f2f3ca5e6ce7adc667072166251cc72d70d49e080c3d6ec05fa62cc0b644"
+    },
+    "website/docs/phase-7/environment.example": {
+      "before": null,
+      "after": "191eb7522d7e15dc1107eb930cb44b17b886bdf68f70fe3398a710ce58d2748c"
+    },
+    "website/docs/phase-7/performance.md": {
+      "before": null,
+      "after": "14027f3261b12d27c526c5ed7ab68411a57be72ca19a374ceec16f1c9de38730"
+    },
+    "website/docs/phase-7/preflight.sql": {
+      "before": null,
+      "after": "2ddc19b67194411ef08b1e9d7767da654075ea86e8f0ed1411d38987136adff3"
+    },
+    "website/docs/phase-7/security-crm.md": {
+      "before": null,
+      "after": "40e43d867972ae7a7beab1483083b63c3ace36ef94201f46a1673f1bb8d2a055"
+    },
+    "website/public/solar-studio/module.html": {
+      "before": "66e97100d97b3e1edf957e4b105b3750fba5c465722a1fd70a1ddb74ea7f54c8",
+      "after": "1dad5497d99cbc4dca4a2c6f868b8588699cdbc8acd47eff60cf6cbc2899e0c4"
+    },
+    "website/public/solar-studio/module.js": {
+      "before": "5986a3bf60cc7b02213203c32c05e371299806ab4796ef5fb34ba2944cbeab28",
+      "after": "6039801f217cda3555504e1a70110256f53d6eee694c537c3cf42a9ddb6e6430"
+    },
+    "website/scripts/seo-audit.py": {
+      "before": "787d1636c41045b45ea9d3e52caec8fd65e86e299a258d46bb44ca7da5f8ca14",
+      "after": "4e5c8c571b5f30d394042923976081812c14705ae0533f5e5d87dd893d613fed"
+    },
+    "website/src/app/cinema.css": {
+      "before": "92532af388074c433b2eed76ad6a8d4a347444d57e06fdeee82a8fed37a716a2",
+      "after": "634a5b00c06722f82377ec69ce20ede9c8449d69390d5af131fa1a3b0ab55094"
+    },
+    "website/src/app/signature.css": {
+      "before": "f0a7dd3764e1ceaaa16d313bd0ba45522d56e09270637e1b093bb80225810154",
+      "after": "435780ae3d958e525bd57a6a4c9cc43ba55a69f6752358f00dbe4641e3e647bf"
+    },
+    "website/src/components/energy-story.tsx": {
+      "before": "f0ee583ad49079cfbdbef6e8af1f0e7bca68f37389c31b2f93881e32943b6faf",
+      "after": "1301ee8ce3b67e16e864942d370d27336bf489b1e130f7a63b1ff72f41d7e311"
+    },
+    "website/src/components/solar-cinema.tsx": {
+      "before": "7d26fc2562178477109b178e6a52b502108d251a9c2402c9670cecd20ac5e7af",
+      "after": "4a763a70bfa4876eac289e9bbe01b4a91c7ba6fd980d9c12084a75ea2378840b"
+    },
+    "website/src/lib/submit-lead.ts": {
+      "before": "bb290451a33c6e432450470f67bbc6f79ef4cb5a4fa4f075f0d9cd5355af5fd1",
+      "after": "96fbcd344d95740e5d7e94d02310bfc03c57970ca44ab6687f10b5253b87d25a"
+    },
+    "website/tests/phase2.cjs": {
+      "before": "4f60382a5514e2abb0d366aa9e387e1905e85146f1d64172eca3bd4deb2602e3",
+      "after": "66158dcb0e01ecb8356860a73e5d832f65dd1a6ca477df6051dbc14d1554c1c1"
+    },
+    "website/tests/phase7-browsers.py": {
+      "before": null,
+      "after": "084e6349ad6bc6beb1e88d373ae54baa11f01026014e1070a00a6b5ba35ee12d"
+    },
+    "website/tests/phase7-receiver.py": {
+      "before": null,
+      "after": "e8c7ce2933ffc5f25a82bab63b31a2419bd577e7c0a1e753b6b760f4db710ad0"
+    },
+    "website/tests/phase7.cjs": {
+      "before": null,
+      "after": "19a5647bb223f88bf4f79b1b1901662f09d83686d5843395dbda6cb8e17a97b2"
+    },
+    "website/next.config.ts": {
+      "before": "73ae527c22201d491a917189d9c1e1f1d3f2f2c8e72c56338820a9a856b4ee44",
+      "after": "dfd29e2d779d864d5d69c32386e6fe41c7bbad5aac73d950cddcaf908e2c13e3"
+    },
+    "website/package-lock.json": {
+      "before": "b03872714ac36b141d90efb07bf457f62bcf3e1f3487951f7d84c6227ddd5897",
+      "after": "dfcf5da69c5ec132463c22db8094f150c151c3235a7221e27d0a37965fe3fd2e"
+    },
+    "website/src/app/about/page.tsx": {
+      "before": "d6ae4b9b245ec5ad829c3819f4a88b2c96574706936dc2190a3cfd6c0db024d4",
+      "after": "9ba93209d97788b1a05acda8a4832acacb039f8f6964e7fd5b250e7f654564ad"
+    },
+    "website/src/app/api/leads/route.ts": {
+      "before": "6d861330c13553469b4b621d7a3ade14072f03256c1afc199d4c4b63313e88ef",
+      "after": "39b959245ba8bbb02a7e0b3d872ac4c398b6e34a903ff102769a91e8dbcd79c5"
+    },
+    "website/src/app/compare-systems/page.tsx": {
+      "before": "8cc3cbf4e5ff6a49db8302f2d3d59703b6502acf0e97bea09bfdd4bbc56f07ef",
+      "after": "1734d3399088c319755230e7c300fc44ef11af6389976f22696b2d80538aa64f"
+    },
+    "website/src/app/pricing/page.tsx": {
+      "before": "7197c6238995c9e41ac99e5cd2b9235804f98a41e6a8f68d507e1a6186fe8b2b",
+      "after": "87aa460ee28e3e2c4306211cce793af035197e1c49eaa226ed4a3026638826ac"
+    },
+    "website/src/components/admin-panel.tsx": {
+      "before": "89acc5bc1ab6dd12ab3e5c25cb403ae13a024e6dea90df6219c1330f6bd4dda6",
+      "after": "8009c666a2579f1bdd328156ed283b7d3e6a257837c493bea352c554ba9755e5"
+    },
+    "website/src/components/calculator.tsx": {
+      "before": "d171798000548195e28c8bcd8f6b2ef9aae6cd97ecbf1481a845aecc242608ae",
+      "after": "11153ac1208cfd3a38e4291edfc248b7440be567e72d26624936dcd3815bb85e"
+    },
+    "website/src/components/lead-form.tsx": {
+      "before": "21d52d6c53897aa94c40ebaa0e497cdcce27958965c0f6d99fced16c0f164f8e",
+      "after": "161853da8f52fcb6ce80ab8487cf67f490d1c91442b2219c8b4e7d2b13be35ed"
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "website/docs/phase-5/README.md": [
+    "88b5dddd144be635ddbbf70de236004474840e47826d83aa146e445274330457",
+    "ee55ef707b469c6085806911fe5ed76dcda4e38bb89f17ccd55f559b01e37da2"
+  ],
+  "website/docs/phase-5/reconciliation.md": [
+    null,
+    "2745afe4ab9c2cbb515872efd24ac6681093cc0454fce4706e9c943d505d9fe2"
+  ],
+  "website/docs/phase-5/staging.md": [
+    "4738541f1d8644c9c6853515bd6cefa283da48dd34f4f2cd8fcbb509388907c7",
+    "5673cd877a43660260553fff95d32df260e58e9d5c7a90490b9376b85fde3daf"
+  ],
+  "website/src/lib/delivery.ts": [
+    "eab9662e1ba2780329a23e89e9cc147942f30998edab17b7184584688a818dcb",
+    "323263e4e9e081e7fef099482c1fa8b228599f93a5fde924d323b3b7e3738695"
+  ],
+  "website/src/lib/submit-lead.ts": [
+    "96fbcd344d95740e5d7e94d02310bfc03c57970ca44ab6687f10b5253b87d25a",
+    "63308aa2c1be95f712f2ca0e89ad7a8c243c474efcdc8928e7ac95384d034c5c"
+  ],
+  "website/tests/local-reconciliation.py": [
+    null,
+    "d7552eed6d51330b8cb944a5bda38ce2dcb21724a29b36785bfb088025a57b9f"
+  ],
+  "website/tests/phase2.cjs": [
+    "66158dcb0e01ecb8356860a73e5d832f65dd1a6ca477df6051dbc14d1554c1c1",
+    "2f7e9696ebc871d45b1e9c04b4077688e95267d877cb2a5b876b317991072712"
+  ],
+  "website/tests/phase5.cjs": [
+    "f64b86f76601d429c1331d1a7b53d90226b41fc5501dcb9c2aafd2604c6c76b8",
+    "9d2d4adff430d56e46c1b25ac42e19674902826eed04594231c5d1fa0df30791"
+  ],
+  "website/tests/phase7-receiver.py": [
+    "e8c7ce2933ffc5f25a82bab63b31a2419bd577e7c0a1e753b6b760f4db710ad0",
+    "0da6a46f7ab9b44e7361c150704488fea3abfd3d676520032620e2590e27853d"
+  ],
+  "website/tests/phase7.cjs": [
+    "19a5647bb223f88bf4f79b1b1901662f09d83686d5843395dbda6cb8e17a97b2",
+    "343cbd4c698b4fc0b101a0b488ce31402b7d751e09a37e7de42027aaba791e58"
+  ],
+  "website/src/components/lead-form.tsx": [
+    "161853da8f52fcb6ce80ab8487cf67f490d1c91442b2219c8b4e7d2b13be35ed",
+    "4d37f596fc96bc3f1a36ec1d44e901cb6776930eb51a97f68704da56d083f924"
+  ],
+  "crm/crm_api.py": [
+    "3f3bd7a051603cf5232c37152d5fd22f2303c9256a197028b33b47384d79b792",
+    "782173d3bbeac5479a5c2c8d2eba86098dfdbfe129978ac3fec2ed8064c02842"
+  ]
+}

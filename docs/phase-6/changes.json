@@ -1,0 +1,179 @@
+{
+  "algorithm": "SHA-256",
+  "checkpoint": "b56768537c017b0bb72e32d814823b31362b3a815692b7e67643aeca1dab5be4",
+  "files": {
+    "docs/phase-6/README.md": {
+      "before": null,
+      "after": "2c6254c586f98d0bea140e9de079b56898fcb79d0fc0e14f65c934e329860b20"
+    },
+    "docs/phase-6/growth.md": {
+      "before": null,
+      "after": "46339e4c94852887fdedecf0cf728c2d41313e6d41d152d278efafee81aea2d7"
+    },
+    "docs/phase-6/monitoring.json": {
+      "before": null,
+      "after": "bbb797b841df72187468242d9a515d76815db6cecbf8b1b7b52b7c012822ea78"
+    },
+    "docs/phase-6/research.md": {
+      "before": null,
+      "after": "2ff302b9ecc3807886aff163525ac0f177b8537292fd212fb2cb18a5b3ce4e99"
+    },
+    "eslint.config.mjs": {
+      "before": null,
+      "after": "76230a01541236f9be67dcd215fa0121d5261116d99706263b8c329bafc7f5d4"
+    },
+    "next.config.ts": {
+      "before": "55db0813ab8264243b304f31cf69082d63091c8a52cb655af206ea60c1a188c2",
+      "after": "73ae527c22201d491a917189d9c1e1f1d3f2f2c8e72c56338820a9a856b4ee44"
+    },
+    "package-lock.json": {
+      "before": "9600b4f24592fbee21f8934e63ed657c51b4be57cfadb73f841aae79c0f6b110",
+      "after": "b03872714ac36b141d90efb07bf457f62bcf3e1f3487951f7d84c6227ddd5897"
+    },
+    "package.json": {
+      "before": "aa7c4a2a089cc3eceb35c39fd982058b72786e4a6941d760b92acae0622da288",
+      "after": "cf2a72e996db80527ed7a0103e73ffa4064cd61efb22d4db1daab9b917c3b378"
+    },
+    "scripts/seo-audit.py": {
+      "before": null,
+      "after": "787d1636c41045b45ea9d3e52caec8fd65e86e299a258d46bb44ca7da5f8ca14"
+    },
+    "src/app/about/page.tsx": {
+      "before": "01938b1a6876a3b5ba38cd06bd35e42b49a0cba0ca3dfb73996c7cdabcf5c40e",
+      "after": "d6ae4b9b245ec5ad829c3819f4a88b2c96574706936dc2190a3cfd6c0db024d4"
+    },
+    "src/app/blog/[slug]/page.tsx": {
+      "before": "d6e25e73613a683a9a34e82b0cdd4148bb8da4ddd56b1f385999a1f932f966f8",
+      "after": "8d4128621f738e07e1bcb9368b24ed825520688a6dba108cafffbc2a93575050"
+    },
+    "src/app/blog/page.tsx": {
+      "before": "2301cb09dd2c6ad374463ece0a09f84e595dda92de22af43c6d899c68a462aad",
+      "after": "f7994db1d53404c3f26ccb35adf33fa6553983a121cdf464c86e915a4600a19c"
+    },
+    "src/app/calculator/page.tsx": {
+      "before": "f2d52cacffcc187d6c184bd1eca4299788e6acfba0a9b9c0fa7d999c6ea14a4d",
+      "after": "e6e10d2f2c1f3643c94289414a1ee59c6db2001bb0a980d063d3ba08fb7a007d"
+    },
+    "src/app/careers/page.tsx": {
+      "before": "a8c5bfb4fbd0705bd6f967f1e1df212f2f7a9004584d54044d5ec2b22f12da13",
+      "after": "5b36e4f54b63b8a68b9914559853de530017c74f13a43531795009eb20d12f73"
+    },
+    "src/app/compare-systems/page.tsx": {
+      "before": "f07a33cc5852ae6d6e38a620129559bbdaaac17b9afa6425a707de09f5c8bfab",
+      "after": "8cc3cbf4e5ff6a49db8302f2d3d59703b6502acf0e97bea09bfdd4bbc56f07ef"
+    },
+    "src/app/contact/page.tsx": {
+      "before": "701627d6a8d8564d69e217371e3a43c51f1f5300a206fc2b5802e3651f8c2433",
+      "after": "d7bac23fdee16e4b3990d604929f4d34a0a507c8acdbb5636c2d21043afffc32"
+    },
+    "src/app/faqs/page.tsx": {
+      "before": "ed97d749ab0d7423d7a4006915fbdfeecf31cdbce5455b93f49e917298aa9656",
+      "after": "4ee198a173778da90ddbf8fdfc1dfedd42e8b4b97520d9261be28d582e3d5bbe"
+    },
+    "src/app/layout.tsx": {
+      "before": "26b66a5eeb9eaeee3752b0e28c18a4eee4abbd9074a87a07e1d8d0cc2bcf0dbf",
+      "after": "09793c0b7ff84a248f9614af0466b32c36f3dfc418e1b81769b3725f2794a5d0"
+    },
+    "src/app/locations/[slug]/page.tsx": {
+      "before": "053510608989d1438d904576336602d3e8b6220041028f3c7f091871e21a94cc",
+      "after": "690f537b8d6d224ae108ab36164c319e22b11a11d359f52888304442ca1ad325"
+    },
+    "src/app/not-found.tsx": {
+      "before": "717a0b1d627e600022d9bd860806ca3b8bd10b06c731081e88c85a782cb4b09b",
+      "after": "75e3bf1b9ca5b77b77fc385eb2a47700e10a879a40336c5ecf413a36482d3f0a"
+    },
+    "src/app/page.tsx": {
+      "before": "e2c9f23e8c829e0c5bf699f399a025b5fe8eb4c4a42a1d15c84ec7639d06b260",
+      "after": "067059b54feefe2a6430a07541f33873e836c11730c0c3168bdaf8c89d164e7d"
+    },
+    "src/app/pricing/page.tsx": {
+      "before": "e5752c063ad066ee4f2a94b7becf3975affe0fe60fddd0dd9582084d388269a7",
+      "after": "7197c6238995c9e41ac99e5cd2b9235804f98a41e6a8f68d507e1a6186fe8b2b"
+    },
+    "src/app/privacy/page.tsx": {
+      "before": "e12a463c85fdc0fb7d60b6e9ce83663da3ca40575106bfc42820135a9c11ce8e",
+      "after": "dc5106da3f9c6ca6ff814f027ddaa5f32b75aabc4e93a6a8d7495c24be86db3a"
+    },
+    "src/app/projects/[slug]/page.tsx": {
+      "before": "90d4a0d7a760b9ec86fbc33f14553123823eb9fe14c44a351ae2236a102b0c90",
+      "after": "85bd18358b1ad13f0e0eda1a92992dc1beb3da2216cb8ecfabc9eab2d48b90f1"
+    },
+    "src/app/projects/page.tsx": {
+      "before": "2ead3ae7027d656b58b5639fc9d6900eba9d85b225f4e8412047f2b2a1dbaacd",
+      "after": "f3a65c6abf8a827bf465ae1d305d0bc2be48a587cddff612bf9956f74a75faac"
+    },
+    "src/app/reading.css": {
+      "before": null,
+      "after": "439032e92c046579f5b9128e7237d848228eece5cbd4525d0944f29ca87905e7"
+    },
+    "src/app/robots.ts": {
+      "before": "0e52ebef74fbe49bffcb38ddda22349d491823e5eea94ebec313587c9faaabc0",
+      "after": "5bccf7cd6fae3326e67bb3b7b8b7a929c68d8fefe5d521ee790ba87c7ebac8e0"
+    },
+    "src/app/services/[slug]/page.tsx": {
+      "before": "232712ab8686a7a3bb666760f606376351732b8b8eb069162956583b155780a5",
+      "after": "9edcbf4f82f4926ce99f3749ad312cbfd9247cb6feed6a9881c959bcfb2f0894"
+    },
+    "src/app/sitemap.ts": {
+      "before": "0c7a6cb53dcaa43fbf790200cf5acd1d9a90f9b8f68cfef0e217c6a0d115d870",
+      "after": "ae7ec583d8bdf7a80bf61fd09214a556db29ac78e007689d0166e58fc008fd7c"
+    },
+    "src/app/terms/page.tsx": {
+      "before": "c780a9a550cb6d85f40f743a884bb0e70fb526be02debb35c43bd37ad9b29d48",
+      "after": "a77618d5e85f3d0a2044ffd0ceba1a69077cdd1e179ae97d2fe000a2cb290acf"
+    },
+    "src/components/assessment-desk.tsx": {
+      "before": "641c6196c37d2cbecbf953d047d65cce186c6175ede716c4d3aa9e7f0ebfaa97",
+      "after": "2c7346c8d8aa45ebb0f8bca726ea684194e0091528b2ab33885df48b41325373"
+    },
+    "src/components/breadcrumbs.tsx": {
+      "before": "53b2c77016809a1762823483d0294955e0a8e6e875c19e78f0ddf08634102a34",
+      "after": "a55c64a8125518a7084a0dccbfa36be19aeae7e9fd8ad27c3b801e12c62e49f1"
+    },
+    "src/components/chrome.tsx": {
+      "before": "a7bba2db7bbe2e9fb8b5e710b7f6178a11705a1ae06c3eaabd19698329ce09b3",
+      "after": "02c8d9010c064d5f3e248543b7058daacad141b876b783647e2c52a043f81337"
+    },
+    "src/components/energy-story.tsx": {
+      "before": "982ae2392616ece1227d535413e5c084ce49325caa71a689dded82667a5e5fd2",
+      "after": "d68e9556b631ba8a3c3377f34f6213cc860ce064c9f57417c009308e8a71cbcc"
+    },
+    "src/components/installation-book.tsx": {
+      "before": "2575989496979e033675c277418445ea1ff8168bb44bf40ba7f6700a2252c938",
+      "after": "6ff1e8940bf7df3ad8c85d689d5cfb2ed490bf8a8170b7165c2183548903c08e"
+    },
+    "src/components/lead-form.tsx": {
+      "before": "dcf4b5d6b767691deb2b967d8b323d80076e0382279ee4562713b99218e521b8",
+      "after": "21d52d6c53897aa94c40ebaa0e497cdcce27958965c0f6d99fced16c0f164f8e"
+    },
+    "src/components/solar-guidance.tsx": {
+      "before": null,
+      "after": "ae7e9f765f2e8997bc3a9c1003d33fce6beaea828cf4572017e8f72abbf20e5c"
+    },
+    "src/components/system-selector.tsx": {
+      "before": "81e8e8e962e35f3690331fe756d1879b551e9614a92651827180ed363471b75e",
+      "after": "ee440fd595c5600c03aa9048739e2a6b0b518e9c1a5186b0b56800ef81bd85d8"
+    },
+    "src/lib/measurement.ts": {
+      "before": null,
+      "after": "5d4a0f6bbc94ee885780903e565d922b5ca317cfab9d58cc6778f3a1930964a4"
+    },
+    "src/lib/seo.tsx": {
+      "before": null,
+      "after": "7d6857967b9aefe1d0fe82198b2ff5f91925d122194c1cc4b0165db83d2d12e6"
+    },
+    "tests/phase6-browser.py": {
+      "before": null,
+      "after": "9b2c7e1c5e10d20a8daa4161a578611910b4202930e14bf3402ac195793ce31c"
+    },
+    "tests/phase6-security.py": {
+      "before": null,
+      "after": "9c702d2655a989c1b0f6d4b62a64075e4574793462cc4da6cd3df1a375247c2b"
+    },
+    "tests/phase6.cjs": {
+      "before": null,
+      "after": "87b419033ba95f7bf6c204d76d092009ed96de3b2d60011aff0aa8d9c951245b"
+    }
+  },
+  "exclusions": "Manifest itself and ignored work and output artifacts. No external CRM edits."
+}

@@ -1,0 +1,23 @@
+# Template only. Configure at build time and runtime using the scoped secret manager.
+# Safe local/private defaults. No endpoint or credential should be inherited.
+EXDELLS_NOINDEX=1
+NEXT_PUBLIC_SITE_URL=
+NEXT_PUBLIC_SUPABASE_URL=
+NEXT_PUBLIC_SUPABASE_ANON_KEY=
+SUPABASE_SERVICE_ROLE_KEY=
+GOOGLE_SITE_VERIFICATION=
+# Keep both inline and worker delivery off. Use separate credentials per tier.
+EXDELLS_INLINE_DELIVERY=disabled
+EXDELLS_OUTBOX=disabled
+CRM_SYNC_URL=
+CRM_SYNC_TOKEN=
+# These belong to a private worker only. Never set the reviewer fields globally.
+EXDELLS_WORKER=disabled
+EXDELLS_REVIEWER_UUID=
+EXDELLS_REVIEW_EVIDENCE=
+# The following belong only to the separate CRM process.
+DATABASE_URL=
+EXDELLS_CRM_API_TOKEN=
+EXDELLS_AUTH_SECRET=
+EXDELLS_SOLAR_SANDBOX=0
+# No SMS, WhatsApp provider, Google OAuth or tracking credentials in the website.

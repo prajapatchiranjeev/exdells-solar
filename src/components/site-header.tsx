@@ -24,7 +24,14 @@ export default function SiteHeader(){
       for(const e of entries) setSection(previous=>e.isIntersecting?e.target.id:previous===e.target.id?'':previous);
     },{rootMargin:'-80px 0px -'+Math.round(innerHeight*.45)+'px'});
     targets.forEach(t=>observer.observe(t));
-    const scroll=()=>setScrolled(window.scrollY>30);
+    // Update the masthead only when crossing its visual threshold.
+    let previous:boolean|undefined;
+    const scroll=()=>{
+      const next=window.scrollY>30;
+      if(next===previous)return;
+      previous=next;
+      setScrolled(next);
+    };
     const outside=(e:PointerEvent)=>{if(!header.current?.contains(e.target as Node))close();};
     function escape(e:KeyboardEvent){
       const open=header.current?.querySelector<HTMLDetailsElement>('details[open]');
@@ -43,9 +50,9 @@ export default function SiteHeader(){
     </div>;
   }
   return <header ref={header} className={'mast '+(pathname==='/'&&!scrolled?'mast-clear':'')} onBlur={e=>{if(!e.currentTarget.contains(e.relatedTarget))close();}}>
-    <div className="mast-inner"><Link href="/" className="logo" aria-label="EXDELLS home">EXDELLS<small>SOLAR · ENGINEERING · ENERGY</small></Link>
-    <nav className="mast-desktop" aria-label="Main"><details><summary className={pathname.startsWith("/services/")||pathname==="/"&&section==="solutions"?"current":""}>Solutions <ChevronDown size={13}/></summary>{panel()}</details> {([['/projects','Installations','installations'],['/calculator','Savings calculator','calculator'],['/about','About','']]).map(([href,label,id])=><Link key={href} href={href} aria-current={pathname===href?'page':undefined} className={pathname==='/'&&id&&section===id?'current':''}>{label}</Link>)}</nav>
-    <Link aria-current={pathname==="/contact"?"page":undefined} className="mast-cta" href="/contact">Consultation <ArrowUpRight size={15}/></Link>
+    <div className="mast-inner"><Link prefetch={false} href="/" className="logo" aria-label="EXDELLS home">EXDELLS<small>SOLAR · ENGINEERING · ENERGY</small></Link>
+    <nav className="mast-desktop" aria-label="Main"><details><summary className={pathname.startsWith("/services/")||pathname==="/"&&section==="solutions"?"current":""}>Solutions <ChevronDown size={13}/></summary>{panel()}</details> {([['/projects','Installations','installations'],['/calculator','Savings calculator','calculator'],['/about','About','']]).map(([href,label,id])=><Link prefetch={false} key={href} href={href} aria-current={pathname===href?'page':undefined} className={pathname==='/'&&id&&section===id?'current':''}>{label}</Link>)}</nav>
+    <Link prefetch={false} aria-current={pathname==="/contact"?"page":undefined} className="mast-cta" href="/contact">Consultation <ArrowUpRight size={15}/></Link>
     <details className="mast-mobile"><summary aria-label="Navigation menu"><Menu size={22}/></summary>{panel()}</details></div>
   </header>;
 }

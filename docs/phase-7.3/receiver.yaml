@@ -1,0 +1,15 @@
+# Review only. This descriptor is deliberately outside the production repository.
+services:
+  - type: web
+    name: exdells-stage-receiver
+    runtime: python
+    plan: free
+    branch: codex/phase73-staging
+    autoDeployTrigger: "off"
+    buildCommand: python -m pip install -r requirements.txt
+    startCommand: python -m uvicorn crm_api:app --host 0.0.0.0 --port $PORT
+    envVars:
+      - key: DATABASE_URL
+        sync: false
+      - key: EXDELLS_CRM_API_TOKEN
+        sync: false
