@@ -1,0 +1,30 @@
+{
+  "website/docs/phase-7.2/OWNER-ACTIONS.md": [
+    null,
+    "77b900ab7104e909d2c355a7013306a304624d35843c28a553b69fac7b9ae7bf"
+  ],
+  "website/docs/phase-7.2/README.md": [
+    null,
+    "0edfb7123537b2c0a70375f5dc428426a503fd830321b871ccca531a2e6c0667"
+  ],
+  "website/docs/phase-7.2/approvals.md": [
+    null,
+    "d7d88ab3aeb97784b5c03238a84e256a3e957afecd01f43fc630f4c273cdd52d"
+  ],
+  "website/docs/phase-7.2/infrastructure.md": [
+    null,
+    "630803b49c8f1fd31ce27bfc4b3bb0a83f29d01a2da75ecbedaa09d398c1b743"
+  ],
+  "website/docs/phase-7.2/staging.env.example": [
+    null,
+    "60c26c8714175525254f8f3cece9ac89b90ea3ef037d3c7c7003e269e500a726"
+  ],
+  "website/docs/phase-7.2/verification.md": [
+    null,
+    "cf046f7acf51230acc8f7c55ed7e15465c3e5a4216932b5c8395b2c82016c8e1"
+  ],
+  "website/src/components/site-header.tsx": [
+    "8d1611d6e8fd344f560a29c622018731fd5d6a15b622cfeda2660c48d79ffc3e",
+    "65047de07a845f1b44b47f2b5e2c54e61e43e12ae068708ef489563b248aae2c"
+  ]
+}

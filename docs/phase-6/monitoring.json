@@ -1,0 +1,17 @@
+{
+  "enabled": false,
+  "timezone": "Asia/Kolkata",
+  "suggestedFrequency": "weekly after a staging release",
+  "localCommand": "npm run seo:audit",
+  "requires": "Credential-free loopback preview on 34266",
+  "report": "outputs/phase6/local.json",
+  "review": [
+    "errors",
+    "warnings",
+    "orphan URLs",
+    "articles older than 180 days",
+    "transfer changes greater than 5%"
+  ],
+  "automaticPublishing": false,
+  "externalSchedule": null
+}

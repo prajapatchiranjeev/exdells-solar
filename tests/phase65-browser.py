@@ -1,0 +1,58 @@
+"""Loopback QA for the new EXDELLS homepage, with WebGL and fallback."""
+from pathlib import Path
+from playwright.sync_api import sync_playwright, expect
+import json,os
+url='http://127.0.0.1:'+str(int(os.environ.get('PORT65','34275')))
+out=Path('outputs/phase65')
+out.mkdir(exist_ok=True,parents=True)
+tag=os.environ.get('EDITION65','final')
+results={}
+with sync_playwright() as pw:
+ b=pw.chromium.launch(channel='chrome',args=['--enable-unsafe-swiftshader','--no-proxy-server'])
+ for w,h in [(1440,900),(390,844)]:
+  p=b.new_page(viewport=dict(width=w,height=h),reduced_motion='reduce')
+  p.set_default_timeout(14000)
+  errors=[]
+  p.on('pageerror',lambda e:errors.append(str(e)))
+  p.route('**/*',lambda r:r.continue_() if r.request.url.startswith(url+'/') and r.request.method=='GET' else r.abort())
+  p.goto(url,wait_until='networkidle')
+  assert not p.evaluate("performance.getEntriesByType('resource').some(r=>r.name.includes('solar-studio'))")
+  p.add_script_tag(path='node_modules/axe-core/axe.min.js')
+  scan="""async()=> (await axe.run(document,{runOnly:{type:'tag',values:['wcag2a','wcag2aa','wcag21a','wcag21aa']}})).violations.map(v=>[v.id,v.nodes.map(n=>n.target.join(' ')).slice(0,5)])"""
+  issues=p.evaluate(scan)
+  p.locator('.inspect').click()
+  frame=p.frame_locator('iframe[title="Interactive photovoltaic module"]')
+  expect(frame.locator('canvas')).to_be_visible(timeout=20000)
+  frame.locator('canvas').press('ArrowLeft')
+  frame.locator('#reset').click();p.wait_for_timeout(400)
+  p.screenshot(path=out/f'{tag}-module-{w}.jpg',quality=92)
+  frame.locator('#explode').click()
+  frame.get_by_role('button',name='Inspect Cells').click()
+  expect(frame.locator('#detail')).to_contain_text('silicon')
+  p.wait_for_timeout(450)
+  p.screenshot(path=out/f'{tag}-layers-{w}.jpg',quality=92)
+  sub=p.frames[-1]
+  sub.add_script_tag(path='node_modules/axe-core/axe.min.js')
+  product=sub.evaluate(scan)
+  p.locator('.exit-panel').click()
+  assert p.locator('.inspect').evaluate('b=>b===document.activeElement')
+  p.locator('.launch').click()
+  expect(p.frame_locator('iframe').locator('canvas[data-frames]')).to_be_visible(timeout=20000)
+  p.wait_for_timeout(750)
+  p.screenshot(path=out/f'{tag}-house-{w}.jpg',quality=92)
+  p.locator('.exit-studio').click()
+  results[w]=dict(issues=issues,product=product,errors=errors)
+  print(w,results[w],flush=True)
+  p.close()
+ p=b.new_page()
+ p.route('**/*',lambda r:r.continue_() if r.request.url.startswith(url+'/') else r.abort())
+ p.add_init_script("HTMLCanvasElement.prototype.getContext=()=>null")
+ p.goto(url,wait_until='networkidle')
+ p.locator('.inspect').click()
+ frame=p.frame_locator('iframe')
+ expect(frame.locator('#hint')).to_contain_text('unavailable')
+ frame.get_by_text('03 Frame').click()
+ expect(frame.locator('#detail')).to_contain_text('Aluminium')
+ b.close()
+ (out/f'{tag}-access.json').write_text(json.dumps(results,indent=2))
+ assert all(not any(v.values()) for v in results.values())

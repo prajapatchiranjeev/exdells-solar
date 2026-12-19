@@ -1,0 +1,62 @@
+[
+  {
+    "path": "docs/phase-3/delivery.md",
+    "baseline": null,
+    "delivered": "2d43db7c49159fc612e80f1c136e0c2f46e6f5832b306da8b523f7cfdc4287c5"
+  },
+  {
+    "path": "public/solar-studio/index.html",
+    "baseline": null,
+    "delivered": "fb928dbc74a7ff45c77e9f9fa35a2415e9e20e10f3ca7339db03dfbbb45c6e79"
+  },
+  {
+    "path": "public/solar-studio/scene.js",
+    "baseline": null,
+    "delivered": "b7f812b20d3bd6ecc08c72e7f581eeadff24c4fae9d3c4f5ecba78623518e708"
+  },
+  {
+    "path": "public/solar-studio/vendor/LICENSE",
+    "baseline": null,
+    "delivered": "bfe119ea4fd413f5f7ca3fcd63adb0c4a073ed39daa2fe7d3e6b769e21272601"
+  },
+  {
+    "path": "public/solar-studio/vendor/three.core.min.js",
+    "baseline": null,
+    "delivered": "61ba0df005b05991361d040d8ff670e1aadfd0ce7aeebd1fdb0725957a8957de"
+  },
+  {
+    "path": "public/solar-studio/vendor/three.module.min.js",
+    "baseline": null,
+    "delivered": "e2b5ee6bccd38fd6d8a2428546b83c5f2426d84b152ef82be8055556e3b40eb6"
+  },
+  {
+    "path": "src/app/edition.css",
+    "baseline": "ccc027447ab2d07e732b95daee644945d319f153cacfff343838b9423f010623",
+    "delivered": "2edc896ed65ca5a0cac9ea6a18cfd0f863fef18e0cc6048cdafece599fcdec03"
+  },
+  {
+    "path": "src/components/energy-story.tsx",
+    "baseline": "ce58fab5b3cd2bc70bd7fd7283e78825cd47e59a09e44e1f0a46f8987d55ede1",
+    "delivered": "982ae2392616ece1227d535413e5c084ce49325caa71a689dded82667a5e5fd2"
+  },
+  {
+    "path": "src/components/installation-book.tsx",
+    "baseline": "b3cee61b41aa5a0f4c0f7882f506bf3d200942734c9f97d5db5e34233e7ad8e3",
+    "delivered": "2575989496979e033675c277418445ea1ff8168bb44bf40ba7f6700a2252c938"
+  },
+  {
+    "path": "tests/phase3-browser.py",
+    "baseline": null,
+    "delivered": "5c0122c69ce70426e24d5bdb68bd898b4fc14dc0e7262e819d17f074351b1b85"
+  },
+  {
+    "path": "src/app/page.tsx",
+    "baseline": "5ecd4b5b7a60a0ffc387ed83b6e3ce8c528052f638059884a7e5c712faf23dd8",
+    "delivered": "e2c9f23e8c829e0c5bf699f399a025b5fe8eb4c4a42a1d15c84ec7639d06b260"
+  },
+  {
+    "path": "src/components/calculator.tsx",
+    "baseline": "27e38adffe56646c69c0f87faa1902e1a64b55acf6b174e2c879b976581962cf",
+    "delivered": "4e47b29dddbe7dcb9d5e6ef0c871c56222951609c54391d9a150401c82f35d5c"
+  }
+]

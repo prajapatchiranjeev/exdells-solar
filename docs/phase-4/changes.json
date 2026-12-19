@@ -1,0 +1,92 @@
+[
+  {
+    "path": "docs/phase-4/delivery.md",
+    "baseline": null,
+    "delivered": "36b860a1a85a3f79db2872aad2906ea07aa54f0d7607cf8c61cf47babdc1cc0a"
+  },
+  {
+    "path": "public/assessment/LICENSE.md",
+    "baseline": null,
+    "delivered": "f2c9fc00fdb66eb99ac156ba52d734af66d8d309f65753ae809ad34ee2883bcb"
+  },
+  {
+    "path": "public/assessment/pdf-lib.min.js",
+    "baseline": null,
+    "delivered": "0f9a5cad07941f0826586c94e089d89b918c46e5c17cf2d5a3c6f666e3bc694f"
+  },
+  {
+    "path": "public/solar-studio/scene.js",
+    "baseline": "b7f812b20d3bd6ecc08c72e7f581eeadff24c4fae9d3c4f5ecba78623518e708",
+    "delivered": "6f09560f1dfceb035c567542c1a9945c6364e89fb4dad0a1b235331e71bd2a42"
+  },
+  {
+    "path": "src/app/calculator/tools.css",
+    "baseline": null,
+    "delivered": "dc0b62dff924b8798a2962fcc5aa6469d578eaa543e095ebfe3c6fcc700cd9ec"
+  },
+  {
+    "path": "src/app/edition.css",
+    "baseline": "2edc896ed65ca5a0cac9ea6a18cfd0f863fef18e0cc6048cdafece599fcdec03",
+    "delivered": "b7c33ebbab7d7b54c48ee943351c846a7b25c5fa3f38506938d78c31da72f65b"
+  },
+  {
+    "path": "src/components/assessment-desk.tsx",
+    "baseline": null,
+    "delivered": "611f427da631fe1da091e6359d5d7e08bd7a2e5bf34986b0c16abf53b7b3a76e"
+  },
+  {
+    "path": "src/components/report.ts",
+    "baseline": null,
+    "delivered": "4b8f98326a41af6c6defb2bf02594604e2b617e13f6f1191592fc3e193531862"
+  },
+  {
+    "path": "src/components/solar-advisor.tsx",
+    "baseline": null,
+    "delivered": "0b5c6a254c2ecb347d0dbfb22bf9bf99b1959d3f61451e234a1b68ceb86d3290"
+  },
+  {
+    "path": "src/lib/assessment.ts",
+    "baseline": null,
+    "delivered": "550e2f1ad0f573d352d6e69c18b6feac3e515b6f05f56facaec03a4a5773608d"
+  },
+  {
+    "path": "tests/assessment.cjs",
+    "baseline": null,
+    "delivered": "df3fa50d297d87a3dd89e146895e3dbb9f5250462819adfed139d9bdb0f9bf08"
+  },
+  {
+    "path": "tests/phase2-browser.py",
+    "baseline": "dc4d60cb135b355bc5ab6b615acb4a31f0a1ee9e160e74e1a9c7cbe83fb8329b",
+    "delivered": "7b292567a4b5ca808e621e6f82286718ec5da43061c81596d81db02523929f3c"
+  },
+  {
+    "path": "tests/phase3-browser.py",
+    "baseline": "5c0122c69ce70426e24d5bdb68bd898b4fc14dc0e7262e819d17f074351b1b85",
+    "delivered": "90f271fde8faf7a26a5a1db7c40b11fdf33ac82aeef5e3e2eab443758eb7e0b1"
+  },
+  {
+    "path": "tests/phase4-browser.py",
+    "baseline": null,
+    "delivered": "6d58c9fa104b29d4f73769fb08f185094152688bec0f3acf0b26410cb2119dcf"
+  },
+  {
+    "path": "src/app/calculator/page.tsx",
+    "baseline": "835d61051f7d87c15fe320f7f4f4cca3885a980c1b75f8636ecb460f54589fb7",
+    "delivered": "f2d52cacffcc187d6c184bd1eca4299788e6acfba0a9b9c0fa7d999c6ea14a4d"
+  },
+  {
+    "path": "src/app/services/[slug]/page.tsx",
+    "baseline": "ee905ab1dd2c722fa18a3925b8cc7a8269430935cc3aeedb4a4ca49ad0e4ff88",
+    "delivered": "232712ab8686a7a3bb666760f606376351732b8b8eb069162956583b155780a5"
+  },
+  {
+    "path": "src/components/calculator.tsx",
+    "baseline": "4e47b29dddbe7dcb9d5e6ef0c871c56222951609c54391d9a150401c82f35d5c",
+    "delivered": "4bd863923f4eb1185f3a7f66c355ab1d3e7888be88e3c2ce5f94f2ed7aa500e0"
+  },
+  {
+    "path": "src/components/lead-form.tsx",
+    "baseline": "bf438a00c69c3190991d6daaba62d910c62784a022868043cfd5b9d3e853c451",
+    "delivered": "b69d43cb04e7e1e3fc71568ac24886c71e697e22789775698fc4fb8f99e193c9"
+  }
+]

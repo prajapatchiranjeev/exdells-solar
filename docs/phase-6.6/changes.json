@@ -1,0 +1,95 @@
+{
+  "algorithm": "SHA-256",
+  "checkpoint": "4aae7487a48c364d1eafd93e025651a6328e1a3d34e75a13b60befb3f12eb0f6",
+  "files": {
+    "docs/phase-6.6/README.md": {
+      "before": null,
+      "after": "3ae8a7bdbe6486260871a42662cec0a6495184aa94e6b773c5df27a66332fe53"
+    },
+    "docs/phase-6.6/assets.md": {
+      "before": null,
+      "after": "9eb95f92fff5ba3807c0ca31e9da988de2e9890c749c5887036edb70dc5c47a3"
+    },
+    "docs/phase-6.6/performance.md": {
+      "before": null,
+      "after": "56e21c3e6e09e3be6b1fe5ff320b57f9dd5fc28d39b5cc59fa1438e4a4ecccdd"
+    },
+    "public/energy/terrace-1200.webp": {
+      "before": null,
+      "after": "88580b2a28851529931704be3d53f7942589fb4f391a095eb1a3ffce3f7b1188"
+    },
+    "public/energy/terrace-768.webp": {
+      "before": null,
+      "after": "f9d4044a076756b44fe25a06a412683ecb8d046b9ea851aa9fe531765f8dce1b"
+    },
+    "public/energy/terrace-full.webp": {
+      "before": null,
+      "after": "fc472fd91f2098144c0f3eeeb67ec1028f3923d0100876cdedce9089b7b1e327"
+    },
+    "public/solar-studio/index.html": {
+      "before": "fb928dbc74a7ff45c77e9f9fa35a2415e9e20e10f3ca7339db03dfbbb45c6e79",
+      "after": "78ac009ce76d8a2cb94176852d6c5bed52e80c0969d83b9eb12207140b968c87"
+    },
+    "public/solar-studio/module.html": {
+      "before": "eaec2308ef1fc0c280d4636077c4069e3e7f0c3ff861a9ffbc1a1d39ac99cebf",
+      "after": "66e97100d97b3e1edf957e4b105b3750fba5c465722a1fd70a1ddb74ea7f54c8"
+    },
+    "public/solar-studio/module.js": {
+      "before": "50aa3341b4142fe58cfb6caf86a39d7c21e9909f0fb18860098072079e943af5",
+      "after": "5986a3bf60cc7b02213203c32c05e371299806ab4796ef5fb34ba2944cbeab28"
+    },
+    "public/solar-studio/scene.js": {
+      "before": "6f09560f1dfceb035c567542c1a9945c6364e89fb4dad0a1b235331e71bd2a42",
+      "after": "34998e44ee082bbb2a2e7f4696335289997dafd5aaa31aede59c291cd834ec16"
+    },
+    "src/app/cinema.css": {
+      "before": "77492ad442113b9d5b7b739946ee59ffc1a3e24c32ec8fb10bbc799b38ce97d5",
+      "after": "92532af388074c433b2eed76ad6a8d4a347444d57e06fdeee82a8fed37a716a2"
+    },
+    "src/app/layout.tsx": {
+      "before": "09793c0b7ff84a248f9614af0466b32c36f3dfc418e1b81769b3725f2794a5d0",
+      "after": "d91cdbef11cd85de8a61841d40f2377091f3a3c1e7cccdbd7f76b40cb9f3f081"
+    },
+    "src/app/page.tsx": {
+      "before": "c0bc83636c6ec0b2768304444290b538943d0cbf2988e2e61e1d95ded02559e9",
+      "after": "0e76d277512daa4d90282499d994d7bf31d71ccd17cdb8a53451b4dfa4d7f9fb"
+    },
+    "src/app/signature.css": {
+      "before": null,
+      "after": "f0a7dd3764e1ceaaa16d313bd0ba45522d56e09270637e1b093bb80225810154"
+    },
+    "src/components/calculator.tsx": {
+      "before": "a828e3c0ea72fcaf9449b199e66805c85fa048eef6a37013d1d9d48dc976c1d3",
+      "after": "d171798000548195e28c8bcd8f6b2ef9aae6cd97ecbf1481a845aecc242608ae"
+    },
+    "src/components/chrome.tsx": {
+      "before": "02c8d9010c064d5f3e248543b7058daacad141b876b783647e2c52a043f81337",
+      "after": "de6d0a70957b133f398005151d0cac11fd270c386cd6348f250f7f13ee79625c"
+    },
+    "src/components/energy-story.tsx": {
+      "before": "25f637d6b44ede0f426027577d8c6b411b2978d7b4245b7355632b8f125760e6",
+      "after": "f0ee583ad49079cfbdbef6e8af1f0e7bca68f37389c31b2f93881e32943b6faf"
+    },
+    "src/components/installation-book.tsx": {
+      "before": "6ff1e8940bf7df3ad8c85d689d5cfb2ed490bf8a8170b7165c2183548903c08e",
+      "after": "1377caf57bc689c9743833127e1d133a2a88f61bd71ce74b0079341360b9bdcd"
+    },
+    "src/components/site-header.tsx": {
+      "before": "47120566c6f85f1c719148ad5fc1616d18ed0da24afda8efdfeed9bead2f66dd",
+      "after": "8d1611d6e8fd344f560a29c622018731fd5d6a15b622cfeda2660c48d79ffc3e"
+    },
+    "src/components/solar-cinema.tsx": {
+      "before": "1a6b7f9ac14f6280f610520417d679c646d3865c35396aad005d4b92930e5b5f",
+      "after": "7d26fc2562178477109b178e6a52b502108d251a9c2402c9670cecd20ac5e7af"
+    },
+    "src/components/solutions-edition.tsx": {
+      "before": "a7c5aeec9b8896c47a001142eb755a1c977b76fea316419833bfaebbe12c7ab3",
+      "after": "70b018c17fdd72ffbaba9fd3117fc7a41a5fbf74dc85b5c500a86e3915228b87"
+    },
+    "tests/phase66-browser.py": {
+      "before": null,
+      "after": "a64b65c6ca9c9b2fd6100c810f69754ae5c9d180c52a065eb33331a67ea8ebe8"
+    }
+  },
+  "exclusions": "Manifest itself and ignored work and output artifacts. No external CRM edits."
+}

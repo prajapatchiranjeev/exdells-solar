@@ -1,0 +1,132 @@
+[
+  {
+    "path": "src/app/admin/page.tsx",
+    "original": "0dc3f061ff17c8c4d64071be5c1c2b12c2954805498b4ef3be3a50528c038976",
+    "delivered": "dd1235675c982daa1df433895daeb125716e2ed21fb6e8917fd2390c25ed8f79"
+  },
+  {
+    "path": "src/app/api/leads/route.ts",
+    "original": "63925023818fff48329eaef37885b6e5718012e8d1849a6a5fbb207df1b5b2e5",
+    "delivered": "9b2bc2469d0e2d3deaa781a0ef98fc80cf03e4a22867f9023af919b2f92b177e"
+  },
+  {
+    "path": "src/app/edition.css",
+    "original": null,
+    "delivered": "ccc027447ab2d07e732b95daee644945d319f153cacfff343838b9423f010623"
+  },
+  {
+    "path": "src/app/layout.tsx",
+    "original": "08381768efc1a297039e33edcdc8c7395755d7622b0a6215be495e55d9abbee3",
+    "delivered": "26b66a5eeb9eaeee3752b0e28c18a4eee4abbd9074a87a07e1d8d0cc2bcf0dbf"
+  },
+  {
+    "path": "src/app/page.tsx",
+    "original": "d751c4801ca08da6a5379dd8c2c662ab7b08e0bf7f8e505aa01af93399250264",
+    "delivered": "5ecd4b5b7a60a0ffc387ed83b6e3ce8c528052f638059884a7e5c712faf23dd8"
+  },
+  {
+    "path": "src/app/projects/page.tsx",
+    "original": "28e5ca326785c9c96ca507dc0ff0043d288816d02d344ab23310db070ee798f0",
+    "delivered": "2ead3ae7027d656b58b5639fc9d6900eba9d85b225f4e8412047f2b2a1dbaacd"
+  },
+  {
+    "path": "src/components/admin-panel.tsx",
+    "original": "872c1bdbf06ddf0567853bb17b61260f036c8ec2ec210210e00182c4e173fc7e",
+    "delivered": "89acc5bc1ab6dd12ab3e5c25cb403ae13a024e6dea90df6219c1330f6bd4dda6"
+  },
+  {
+    "path": "src/components/breadcrumbs.tsx",
+    "original": "a76b364e8881d8d751545c50821a0a6dd00e88925dce088af095acd8ab0489c1",
+    "delivered": "53b2c77016809a1762823483d0294955e0a8e6e875c19e78f0ddf08634102a34"
+  },
+  {
+    "path": "src/components/calculator.tsx",
+    "original": "f7dd9ebbed397449afe60f2f86c44ae4dc6c2cb09e1762589ac5476e0779cbd3",
+    "delivered": "27e38adffe56646c69c0f87faa1902e1a64b55acf6b174e2c879b976581962cf"
+  },
+  {
+    "path": "src/components/energy-story.tsx",
+    "original": null,
+    "delivered": "ce58fab5b3cd2bc70bd7fd7283e78825cd47e59a09e44e1f0a46f8987d55ede1"
+  },
+  {
+    "path": "src/components/installation-book.tsx",
+    "original": null,
+    "delivered": "b3cee61b41aa5a0f4c0f7882f506bf3d200942734c9f97d5db5e34233e7ad8e3"
+  },
+  {
+    "path": "src/components/lead-form.tsx",
+    "original": "c439c7dd943a82cab7ac269b85eab8d9b6258e9ccfe21fd85235a2dcbdfdd62a",
+    "delivered": "bf438a00c69c3190991d6daaba62d910c62784a022868043cfd5b9d3e853c451"
+  },
+  {
+    "path": "src/components/site-header.tsx",
+    "original": "912571d6a9a70972a79a6c2114e3a86a172e750f41b8ac04a2ff01603faf97a7",
+    "delivered": "47120566c6f85f1c719148ad5fc1616d18ed0da24afda8efdfeed9bead2f66dd"
+  },
+  {
+    "path": "src/components/solutions-edition.tsx",
+    "original": null,
+    "delivered": "05d1ba3e9cd993c9bd314f6e701f7de7df09534214e96cfa59a3b3e44932c36b"
+  },
+  {
+    "path": "src/lib/installations.ts",
+    "original": null,
+    "delivered": "cf64c587a213c83997e2f46942a1bb86df24441ee31166eff23fe7ab8e746b55"
+  },
+  {
+    "path": "src/lib/solar-plan.ts",
+    "original": null,
+    "delivered": "8e8d54840514885424651a0b3a170e45fa3f1f2110f6b507b1cea97ceeea4e86"
+  },
+  {
+    "path": "src/lib/staff-access.ts",
+    "original": null,
+    "delivered": "df042c35c1fc49c5dfb3914895e30fa4a4d596ce311e5530afae809dafb942c9"
+  },
+  {
+    "path": "src/lib/submit-lead.ts",
+    "original": null,
+    "delivered": "55fabe1fba95b79d0199fc2f4747440aa788a97f0d0727600e6a1e6464ec3760"
+  },
+  {
+    "path": "public/fonts/instrumentserif-OFL.txt",
+    "original": null,
+    "delivered": "129ed7618959716959f2941fdd5b49e0ad6e6c1d78726761786a00253d865521"
+  },
+  {
+    "path": "public/fonts/instrumentserif.woff2",
+    "original": null,
+    "delivered": "5a51946dfffa82972bc98745359c46761515641fda557c25116459a9f83da4a7"
+  },
+  {
+    "path": "public/fonts/manrope-OFL.txt",
+    "original": null,
+    "delivered": "58172e0c0fac2cda8a37b348164bb55e44b0e69051e557e92b1d3f6910141f7b"
+  },
+  {
+    "path": "public/fonts/manrope.woff2",
+    "original": null,
+    "delivered": "8c2def024c1bf31aacf3624ae3c4d701269b4ec3dc765c04830839f0d36b2d9e"
+  },
+  {
+    "path": "public/fonts/spacegrotesk-OFL.txt",
+    "original": null,
+    "delivered": "564ce565c371c5e5bbf286006565a7c9aa55a9f56e7ca58d56e05d649dd61a72"
+  },
+  {
+    "path": "public/fonts/spacegrotesk.woff2",
+    "original": null,
+    "delivered": "0640890476fc1198ab4de571fb658de443c4d85b66466ec09534a8737ab1ce9d"
+  },
+  {
+    "path": "tests/phase2-browser.py",
+    "original": null,
+    "delivered": "dc4d60cb135b355bc5ab6b615acb4a31f0a1ee9e160e74e1a9c7cbe83fb8329b"
+  },
+  {
+    "path": "tests/phase2.cjs",
+    "original": null,
+    "delivered": "15684460298254fee2ac3f33cc626c82069db1485db5891510e4d61332e6ae79"
+  }
+]

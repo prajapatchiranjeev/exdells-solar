@@ -1,0 +1,139 @@
+{
+  "algorithm": "SHA-256",
+  "checkpoint": "cfe81cb751a5df22761d54ad8e9dee7768b5670ef77c9e79fdeda0253f124247",
+  "files": {
+    "docs/phase-6.5/README.md": {
+      "before": null,
+      "after": "a4fde04e4f7f4ca530e93cb223877487fd3ff579bba68ac041a2c0da903d8301"
+    },
+    "docs/phase-6.5/assets.md": {
+      "before": null,
+      "after": "cb527de86298b1b2f9ebea1c94c91d68db54f6f415f68db7985e8de573f46bef"
+    },
+    "docs/phase-6.5/prompts.json": {
+      "before": null,
+      "after": "d4c3fa1885aa40df7c5004c5fb7567c9b237fa10314f343af5969e480368277e"
+    },
+    "public/energy/cell-1200.webp": {
+      "before": null,
+      "after": "83cd6074b118618361bc848defebcd8ce395a3b6ec9d24c238b0fac086f82f3d"
+    },
+    "public/energy/cell-768.webp": {
+      "before": null,
+      "after": "89c01a0da7ff38c16bc7eb526b1ffea148dd28c4051a34462871656d27300029"
+    },
+    "public/energy/cell-full.webp": {
+      "before": null,
+      "after": "f131889a7ab733372fd89303f0047a1eb03e15768b7495c9e58b769b9a87c1b7"
+    },
+    "public/energy/cutaway-1200.webp": {
+      "before": null,
+      "after": "06eaff54a320a6e888df48d6f6f712b5a13c87f5d67817c0edae700463c17b26"
+    },
+    "public/energy/cutaway-768.webp": {
+      "before": null,
+      "after": "0c7079aa0431c9b9880f15e4187eb7415859ad78b627ff6e1f798cfd332e180a"
+    },
+    "public/energy/cutaway-full.webp": {
+      "before": null,
+      "after": "faa452b7acf323e66140a003836dd1a23d6cbc23bdba46a9b69437cbc4353ba5"
+    },
+    "public/energy/factory-1200.webp": {
+      "before": null,
+      "after": "bc5d99aef7dd562ac183dd89317e8a5b3c4ae8259d4f729eb8ac70c61333e3b5"
+    },
+    "public/energy/factory-768.webp": {
+      "before": null,
+      "after": "2df9666aa0355f624a763009e5fab4d8738b165f313f5bac7e745be5be1d2f8d"
+    },
+    "public/energy/factory-full.webp": {
+      "before": null,
+      "after": "58b3bc1b091b64c2ca37ea15308d5319335e52ad17edd9e2a6d20d82be7bb230"
+    },
+    "public/energy/horizon-1200.webp": {
+      "before": null,
+      "after": "de15c2bdf04becbeb1dce196c43f4f8152a6b86478efbf7c9fabf7c24d7f2cca"
+    },
+    "public/energy/horizon-768.webp": {
+      "before": null,
+      "after": "df45d868377a58222313b7869f2de1eec99da83110cd8ff674437bbec2b854b2"
+    },
+    "public/energy/horizon-full.webp": {
+      "before": null,
+      "after": "e9252c9f3e3013b5c5cae1f86a38844ead94df7665a8d776481094a9b39a9230"
+    },
+    "public/energy/mobile-480.webp": {
+      "before": null,
+      "after": "1ba1d302eefb24b8f46a443d47e83f07075cc925c82d2af6512438a6a245293b"
+    },
+    "public/energy/mobile-768.webp": {
+      "before": null,
+      "after": "8a96ea9d8f5ee20b11da19f96ef34142ceb976d1de55f89d86e589f5a1535200"
+    },
+    "public/energy/mobile-full.webp": {
+      "before": null,
+      "after": "6cd8489b66f7f87c1055cbab7bd3a1ac156d6ecae208cc6a35a29f87d9cfc30d"
+    },
+    "public/energy/society-1200.webp": {
+      "before": null,
+      "after": "cf25273e774858be791b2ce62fb424386c81b9e4d7ce26e0e72d85c4d9315147"
+    },
+    "public/energy/society-768.webp": {
+      "before": null,
+      "after": "464cd972b2dc0d43ebfe304771687293c94630f22d46c37a52306097b48402f1"
+    },
+    "public/energy/society-full.webp": {
+      "before": null,
+      "after": "63564db143afb4b95222d7e084dcaf832b0c14897727d8d833b3f72a49f25f1c"
+    },
+    "public/energy/villa-1200.webp": {
+      "before": null,
+      "after": "08b03e58066d81ba4279f989712ff9ca849ac0a15e86af99a97395a1f6e37434"
+    },
+    "public/energy/villa-768.webp": {
+      "before": null,
+      "after": "ae870e67380260907a1684f2ac91c022d9bdf1a47aff940ed1262001aa96b88f"
+    },
+    "public/energy/villa-full.webp": {
+      "before": null,
+      "after": "8f92b41e08a0f722e0faf11b8fb5e1c46b12c15e736a4b34ee96ada62264c572"
+    },
+    "public/solar-studio/module.html": {
+      "before": null,
+      "after": "eaec2308ef1fc0c280d4636077c4069e3e7f0c3ff861a9ffbc1a1d39ac99cebf"
+    },
+    "public/solar-studio/module.js": {
+      "before": null,
+      "after": "50aa3341b4142fe58cfb6caf86a39d7c21e9909f0fb18860098072079e943af5"
+    },
+    "src/app/cinema.css": {
+      "before": null,
+      "after": "77492ad442113b9d5b7b739946ee59ffc1a3e24c32ec8fb10bbc799b38ce97d5"
+    },
+    "src/app/page.tsx": {
+      "before": "067059b54feefe2a6430a07541f33873e836c11730c0c3168bdaf8c89d164e7d",
+      "after": "c0bc83636c6ec0b2768304444290b538943d0cbf2988e2e61e1d95ded02559e9"
+    },
+    "src/components/calculator.tsx": {
+      "before": "4bd863923f4eb1185f3a7f66c355ab1d3e7888be88e3c2ce5f94f2ed7aa500e0",
+      "after": "a828e3c0ea72fcaf9449b199e66805c85fa048eef6a37013d1d9d48dc976c1d3"
+    },
+    "src/components/energy-story.tsx": {
+      "before": "d68e9556b631ba8a3c3377f34f6213cc860ce064c9f57417c009308e8a71cbcc",
+      "after": "25f637d6b44ede0f426027577d8c6b411b2978d7b4245b7355632b8f125760e6"
+    },
+    "src/components/solar-cinema.tsx": {
+      "before": null,
+      "after": "1a6b7f9ac14f6280f610520417d679c646d3865c35396aad005d4b92930e5b5f"
+    },
+    "src/components/solutions-edition.tsx": {
+      "before": "05d1ba3e9cd993c9bd314f6e701f7de7df09534214e96cfa59a3b3e44932c36b",
+      "after": "a7c5aeec9b8896c47a001142eb755a1c977b76fea316419833bfaebbe12c7ab3"
+    },
+    "tests/phase65-browser.py": {
+      "before": null,
+      "after": "8b17326042b009ba6d217efffba76b5f2427c88726b2a29fec51d21b6a1aa7b7"
+    }
+  },
+  "exclusions": "Manifest itself and ignored work and output artifacts. No external CRM edits."
+}

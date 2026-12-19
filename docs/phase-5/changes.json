@@ -1,0 +1,101 @@
+{
+  "checkpoint": "a07ddc1c04d461c93d6384521aec028e727e2cb867909b4cbbcd0d03e4627307",
+  "website": {
+    "docs/phase-5/README.md": {
+      "before": null,
+      "after": "88b5dddd144be635ddbbf70de236004474840e47826d83aa146e445274330457"
+    },
+    "docs/phase-5/outbox.sql": {
+      "before": null,
+      "after": "28c6260e4ca451e137945a7145fbaedf0801eb2e8d52c7c223aeac6a62921b40"
+    },
+    "docs/phase-5/ownership.sql": {
+      "before": null,
+      "after": "3ae50696595bf50441a55d68b2c1db57326aa097a1535c50cbd087b4961745d0"
+    },
+    "docs/phase-5/staging.md": {
+      "before": null,
+      "after": "4738541f1d8644c9c6853515bd6cefa283da48dd34f4f2cd8fcbb509388907c7"
+    },
+    "public/assessment/fontkit-LICENSE.txt": {
+      "before": null,
+      "after": "cf22b8198f0886a8d4626121579114f23141070e1fceab02ab3c1c361e163440"
+    },
+    "public/assessment/fontkit.min.js": {
+      "before": null,
+      "after": "d8df561b9fba98e24f2e5130e40948809281bbbc55a20c412359f1a0a5eb35a6"
+    },
+    "public/assessment/manrope.ttf": {
+      "before": null,
+      "after": "3ae11c49db0455a3cc33e37d380f20fdb8c7f8b41dc07625c177e3d87a9d6ae6"
+    },
+    "scripts/website-delivery.mjs": {
+      "before": null,
+      "after": "2a00c2b414fb8767fb4393c65831bb2e58d580039e3d123e16cb40e6c7b54d08"
+    },
+    "src/components/assessment-desk.tsx": {
+      "before": "611f427da631fe1da091e6359d5d7e08bd7a2e5bf34986b0c16abf53b7b3a76e",
+      "after": "641c6196c37d2cbecbf953d047d65cce186c6175ede716c4d3aa9e7f0ebfaa97"
+    },
+    "src/components/report.ts": {
+      "before": "4b8f98326a41af6c6defb2bf02594604e2b617e13f6f1191592fc3e193531862",
+      "after": "e5d4c568fcdaaeb8e2324ff322ea021cae31a803dfd9758668fb484ae16de284"
+    },
+    "src/components/solar-advisor.tsx": {
+      "before": "0b5c6a254c2ecb347d0dbfb22bf9bf99b1959d3f61451e234a1b68ceb86d3290",
+      "after": "d219f4c856505070f7cdf45adfe94323c3f357f3ab5cd428ee7e53b4178075b0"
+    },
+    "src/lib/delivery.ts": {
+      "before": null,
+      "after": "eab9662e1ba2780329a23e89e9cc147942f30998edab17b7184584688a818dcb"
+    },
+    "src/lib/submit-lead.ts": {
+      "before": "55fabe1fba95b79d0199fc2f4747440aa788a97f0d0727600e6a1e6464ec3760",
+      "after": "bb290451a33c6e432450470f67bbc6f79ef4cb5a4fa4f075f0d9cd5355af5fd1"
+    },
+    "tests/load-lead.cjs": {
+      "before": null,
+      "after": "3cfb03607d7aacac1c5238aa6182c515ff24700daecd3bd9289469a81fac188b"
+    },
+    "tests/phase2.cjs": {
+      "before": "15684460298254fee2ac3f33cc626c82069db1485db5891510e4d61332e6ae79",
+      "after": "4f60382a5514e2abb0d366aa9e387e1905e85146f1d64172eca3bd4deb2602e3"
+    },
+    "tests/phase5-browser.py": {
+      "before": null,
+      "after": "83106104ef8acda6a8d3f1f4101d265cc91635e1c79e215822329aef897a28ef"
+    },
+    "tests/phase5.cjs": {
+      "before": null,
+      "after": "f64b86f76601d429c1331d1a7b53d90226b41fc5501dcb9c2aafd2604c6c76b8"
+    },
+    "tests/solar_sandbox.py": {
+      "before": null,
+      "after": "5e9e4a9bf3b82c7aa154e2b6b83644f8d1599d355df8fb367c3ae6403d44fa1e"
+    },
+    "src/app/api/leads/route.ts": {
+      "before": "9b2bc2469d0e2d3deaa781a0ef98fc80cf03e4a22867f9023af919b2f92b177e",
+      "after": "6d861330c13553469b4b621d7a3ade14072f03256c1afc199d4c4b63313e88ef"
+    },
+    "src/components/lead-form.tsx": {
+      "before": "b69d43cb04e7e1e3fc71568ac24886c71e697e22789775698fc4fb8f99e193c9",
+      "after": "dcf4b5d6b767691deb2b967d8b323d80076e0382279ee4562713b99218e521b8"
+    }
+  },
+  "crm": {
+    "integrations/solar_desk.py": {
+      "before": null,
+      "after": "7d9e4960182d36078d46fbc5c669ea051bdb3434e24fa4fb6805e45c4655616c"
+    },
+    "integrations/solar_rules.py": {
+      "before": null,
+      "after": "591609892956764174bd541e95ee1e8557e07e31ee49f74006f70a7e954aa082"
+    },
+    "pages/1_CRM_Dashboard.py": {
+      "before": "6ec4e57b6d093d6e8ce57f86c5201fee46fce7ab89ba4f9e31ad19a7d81306ba",
+      "after": "2d2884d4798f0aea38db2faae8bbe8f8b0f4c75db99ab4d18191e516fb4dbccd"
+    }
+  },
+  "excluded": "Manifest itself, ignored work and outputs. CRM dashboard supplied as insertion only.",
+  "algorithm": "SHA-256"
+}

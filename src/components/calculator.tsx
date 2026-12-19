@@ -1,20 +1,27 @@
 'use client';
-import {useMemo,useState} from 'react';
-import {ArrowUpRight,Sun,IndianRupee,PanelsTopLeft} from 'lucide-react';
+import {useState} from 'react';
+import {estimate,propertyTypes} from '@/lib/solar-plan';
 
-const assumptions={generationPerKw:120};
+const format=(v:number)=>Math.round(v).toLocaleString('en-IN');
 export default function Calculator(){
- const [bill,setBill]=useState(5000);const [area,setArea]=useState(500);const [tariff,setTariff]=useState(7);const [category,setCategory]=useState('Home');const [state,setState]=useState('Rajasthan');
- const result=useMemo(()=>{const consumption=bill/Math.max(1,tariff);const capacity=Math.min(20,Math.max(0,Math.min(area/100,consumption/assumptions.generationPerKw)));const generation=capacity*assumptions.generationPerKw;const monthlySavings=Math.min(generation*tariff,bill);return{capacity,generation,monthlySavings,yearly:monthlySavings*12}},[bill,area,tariff]);
- const metrics=[{label:'Suggested system size',value:`${result.capacity.toFixed(1)} kW`,icon:PanelsTopLeft},{label:'Monthly generation',value:`~${Math.round(result.generation).toLocaleString('en-IN')} units`,icon:Sun},{label:'Potential monthly savings',value:`~₹${Math.round(result.monthlySavings).toLocaleString('en-IN')}`,icon:IndianRupee},{label:'Potential annual savings',value:`~₹${Math.round(result.yearly).toLocaleString('en-IN')}`,icon:IndianRupee}];
- return <div className="calculator-shell">
-  <div className="calculator-inputs"><div className="calculator-heading"><span className="eyebrow">01 · Tell us about your site</span><h3 className="display">A useful first estimate.</h3><p className="muted">Move the numbers to see how your roof and bill could shape a system.</p></div>
-   <label className="field-label">Monthly electricity bill <span>₹</span><input type="number" min="0" step="500" value={bill} onChange={e=>setBill(Math.max(0,Number(e.target.value)||0))}/><small>Enter the amount before any arrears or one-time charges.</small></label>
-   <label className="field-label">{category==='Housing Society'?'Shared usable rooftop area':'Usable rooftop area'} <span>sq. ft.</span><input type="number" min="0" step="25" value={area} onChange={e=>setArea(Math.max(0,Number(e.target.value)||0))}/><small>{category==='Housing Society'?'Estimate clear shared roof area; final capacity depends on structure, access and meter arrangements.':'Use only the clear, shadow-free area you can dedicate to panels.'}</small></label>
-   <div className="field-row"><label className="field-label">Property type<select value={category} onChange={e=>setCategory(e.target.value)}><option>Home</option><option>Commercial</option><option>Housing Society</option></select></label><label className="field-label">Location<select value={state} onChange={e=>setState(e.target.value)}><option>Rajasthan</option><option>Other state</option></select></label></div>
-   <label className="field-label">Electricity tariff <span>₹ / unit</span><input type="number" min="1" max="100" step="0.5" value={tariff} onChange={e=>setTariff(Math.max(1,Number(e.target.value)||1))}/><small>Adjust this to match your latest bill.</small></label>
-   <p className="estimate-note">Planning aid only. Production and savings vary with roof direction, shading, weather, sanctioned load, tariffs and utility rules. A site survey is needed before any recommendation.</p>
-  </div>
-  <div className="calculator-results"><div className="result-head"><span className="eyebrow">02 · Your planning snapshot</span><span className="live-pill"><i/> Live estimate</span></div><div className="result-grid">{metrics.map(({label,value,icon:Icon},i)=><div className={`metric ${i===0?'metric-primary':''}`} key={label}><Icon size={17}/><small>{label}</small><strong>{value}</strong></div>)}</div><div className="result-footer"><p className="muted">Generation planning uses {assumptions.generationPerKw} units/kW/month as a broad assumption. Savings vary by tariff, self-consumption, roof conditions and utility rules. For package prices, review the dated 2025 list and confirm scope in a current quotation.</p><a className="btn" href="/pricing">View 2025 price reference <ArrowUpRight size={15}/></a><a className="text-link" style={{marginLeft:18}} href={`/contact?customer=${encodeURIComponent(category.toLowerCase())}&state=${encodeURIComponent(state)}`}>Request a site assessment <ArrowUpRight size={15}/></a></div></div>
- </div>
+ const [bill,setBill]=useState('5000'),[area,setArea]=useState('500'),[tariff,setTariff]=useState('7');
+ const [property,setProperty]=useState<string>('Residential'),[state,setState]=useState('Rajasthan');
+ const valid=bill!==''&&area!==''&&tariff!==''&&+tariff>=1&&+tariff<=100&&+bill>=0&&+bill<=100000000&&+area>=0;
+ const r=estimate(+bill,+area,+tariff);
+ const query=new URLSearchParams({customer:property.toLowerCase(),state,monthly_bill:bill,area,tariff,via:"Savings",capacity:r.capacity.toFixed(1)+' kW'});
+ return <div className="meter-desk"><div className="meter-fields"><label>Property type<select aria-label="Property type" value={property} onChange={e=>setProperty(e.target.value)}>{propertyTypes.map(s=><option key={s}>{s}</option>)}</select></label>
+ <label>Location<select aria-label="Location" value={state} onChange={e=>setState(e.target.value)}><option>Rajasthan</option><option>Other state</option></select></label>
+ <label>Monthly bill (₹)<input type="number" min="0" max="100000000" value={bill} onChange={e=>setBill(e.target.value)}/></label>
+ <label>Usable roof (sq ft)<input type="number" min="0" value={area} onChange={e=>setArea(e.target.value)}/></label>
+ <label>Tariff (₹ per unit)<input type="number" step=".1" min="1" max="100" value={tariff} onChange={e=>setTariff(e.target.value)}/></label>
+ <label className="meter-scale">Adjust bill
+ <input aria-label="Monthly bill slider in rupees" style={{backgroundSize:Math.min(100,Math.max(0,+bill/200))+"% 4px,100% 4px"}} type="range" min="0" max={Math.max(20000,Math.min(+bill,100000000))} step="100" value={Math.min(+bill,100000000)} onChange={e=>setBill(e.target.value)}/>
+ <output>₹{format(+bill)}</output></label>
+ <p className="meter-note">Allow 100 sq ft/kW and 120 units/kW per month. Planning limit: 20 kW. Shading, self-consumption and utility rules affect the result.</p></div>
+ <div className="meter-results" aria-live="polite">{valid?<><div className="kicker">Indicative monthly savings</div><strong className="rupees">₹{format(r.savings)}</strong>
+ <div className="meter-cap"><span>Solar share of use</span><strong>{r.consumption?Math.round(r.generation/r.consumption*100):0}%</strong></div>
+ <div className="energy-bars" role="img" aria-label={`Estimated generation ${format(r.generation)} of ${format(r.consumption)} units used monthly`}><span style={{width:(r.consumption?100*r.generation/r.consumption:0)+'%'}}/></div>
+ <div className="energy-ledger"><span>Solar generation<strong>{format(r.generation)} <small>kWh</small></strong></span><span>Estimated use<strong>{format(r.consumption)} <small>kWh</small></strong></span></div><p>Monthly estimates · 1 unit = 1 kWh</p>
+ <dl><div><dt>System capacity</dt><dd>{r.capacity.toFixed(1)} kW</dd></div><div><dt>Potential annual savings</dt><dd>₹{format(r.annual)}</dd></div></dl>
+ <p>Sizing limit · {r.limit}</p><a className="gold-action" href={'/contact?'+query}>Assess this estimate ↗</a><a className="advanced" href={"/calculator?"+query}>Roof planner, advisor &amp; PDF ↗</a></>:<p>Enter a bill and roof area of zero or more, and a tariff from ₹1 to ₹100.</p>}</div></div>;
 }
