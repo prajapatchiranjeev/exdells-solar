@@ -231,3 +231,19 @@ body{font-size:16px;line-height:1.7}
 /* Masonry treatment for live Instagram posts: each column fills its own height. */
 
 .instagram-section{background:#f4f2ec;color:#151515;border-color:#e3dfd5}.instagram-section .eyebrow{color:#9a7427}.instagram-section .muted{color:#53545a}.instagram-heading{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:28px;align-items:end;margin-bottom:30px}.instagram-heading h2{font-size:clamp(42px,5vw,66px);line-height:1.04;margin:18px 0 12px}.instagram-heading .gold{color:#ae862e}.instagram-follow{display:inline-flex;align-items:center;gap:10px;padding:14px 18px;background:#c9a44c;color:#101114;text-decoration:none;font-size:11px;letter-spacing:.08em;text-transform:uppercase;white-space:nowrap;transition:background .2s}.instagram-follow:hover,.instagram-follow:focus-visible{background:#dfc16b;outline:2px solid #8a6b27;outline-offset:3px}.installation-gallery{display:grid;grid-template-columns:1.06fr 1fr 1fr;grid-template-rows:repeat(2,minmax(230px,270px));gap:12px}.installation-photo{position:relative;display:block;min-width:0;min-height:230px;overflow:hidden;background:#d9d6ce;color:#fff;text-decoration:none;isolation:isolate}.installation-photo-1{grid-row:1/span 2}.installation-photo img{z-index:-2;object-fit:cover;transition:transform .6s cubic-bezier(.2,.75,.25,1)}.installation-photo-1 img{object-position:center 55%}.installation-photo-3 img{object-position:center 48%}.installation-photo-4 img,.installation-photo-5 img{object-position:center 48%}.installation-photo-shade{position:absolute;inset:25% 0 0;background:linear-gradient(180deg,transparent 5%,#080a0ebf 100%);opacity:.82;transition:opacity .25s}.installation-photo-caption{position:absolute;inset:auto 0 0;padding:clamp(16px,2vw,24px);display:flex;flex-direction:column;gap:8px}.installation-photo-caption small{color:#f1d274;font-size:9px;font-weight:700;letter-spacing:.16em}.installation-photo-caption strong{max-width:370px;font:clamp(20px,2vw,27px)/1.1 Georgia,serif}.installation-photo-link{display:flex;align-items:center;gap:5px;margin-top:4px;color:#fff;font-size:10px;letter-spacing:.08em;text-transform:uppercase;opacity:.88}.installation-photo:hover img,.installation-photo:focus-visible img{transform:scale(1.045)}.installation-photo:hover .installation-photo-shade,.installation-photo:focus-visible .installation-photo-shade{opacity:1}.installation-photo:focus-visible{outline:3px solid #c9a44c;outline-offset:3px;z-index:2}.instagram-note{margin:12px 0 0;color:#686868;font-size:11px}@media(max-width:900px){.instagram-heading{grid-template-columns:1fr;align-items:start}.instagram-follow{justify-self:start}.installation-gallery{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:auto}.installation-photo{aspect-ratio:1.25}.installation-photo-1{grid-column:1/-1;grid-row:auto;aspect-ratio:16/9}}@media(max-width:560px){.instagram-heading h2{font-size:40px}.instagram-follow{font-size:10px;padding:12px 14px}.installation-gallery{grid-template-columns:1fr;gap:10px}.installation-photo,.installation-photo-1{grid-column:auto;grid-row:auto;aspect-ratio:4/3}.installation-photo-1 img{object-position:center 60%}}
+
+/* Hide lead form honeypot while keeping bot protection active */
+.form-honeypot {
+  position: absolute !important;
+  width: 1px !important;
+  height: 1px !important;
+  padding: 0 !important;
+  margin: -1px !important;
+  overflow: hidden !important;
+  clip: rect(0, 0, 0, 0) !important;
+  white-space: nowrap !important;
+  border: 0 !important;
+  opacity: 0 !important;
+  pointer-events: none !important;
+}
+

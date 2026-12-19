@@ -1,0 +1,35 @@
+<!doctype html><html lang="en-IN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Sun study · EXDELLS</title>
+<style>
+@font-face{font-family:Space;src:url(/fonts/spacegrotesk.woff2)}
+*{box-sizing:border-box}body{margin:0;background:#111512;color:#faf8ed;font:15px Space,system-ui}main{display:grid;grid-template-columns:1fr 320px;height:100dvh}section{position:relative;overflow:hidden;background:#c8c0ae;min-width:0}canvas{display:block;width:100%;height:100%;touch-action:none;cursor:grab}aside{padding:28px;overflow:auto}h1{font-size:36px;letter-spacing:-.06em;line-height:1;margin:15px 0}small{color:#f5d78e;text-transform:uppercase;letter-spacing:.14em;font-size:10px}p{color:#d1d5cd;line-height:1.45;margin:10px 0}button{font:inherit;min-height:44px;min-width:44px;background:#18201d;color:white;border:1px solid #ffffff40;cursor:pointer}button:hover,button[aria-pressed=true]{background:#f5d78e;color:#141814}button:focus-visible,input:focus-visible{outline:3px solid #d4af37}nav{display:flex;gap:3px;margin:14px 0}nav button{flex:1;font-size:13px}input{width:100%;accent-color:#f5d78e;min-height:32px}output{display:block;font-size:30px;color:#f5d78e}footer{position:absolute;bottom:12px;left:50%;transform:translateX(-50%);display:flex;white-space:nowrap}footer button{padding:0 12px}.pin{position:absolute;transform:translate(-50%,-50%);border-radius:50%;border:2px solid #fcde88;box-shadow:0 2px 12px #0005}#status{position:absolute;top:12px;left:12px;background:#101611ed;padding:10px 16px;max-width:85%}#note{font-size:13px}hr{border:none;border-top:1px solid #ffffff38;margin:18px 0}
+@media(max-width:760px){main{display:block;height:auto}section{height:47dvh;min-height:275px}aside{padding:18px}h1{font-size:25px;margin:8px 0}aside p{font-size:13px}nav{margin:8px 0}hr{margin:10px 0}#status{font-size:12px}}
+details{margin-top:12px;font-size:14px}summary{cursor:pointer;padding:10px 0;color:#f5d78e}details svg{display:block;width:100%}#info{margin-bottom:10px}body{background:#101010}button:not(.pin):not([aria-pressed=true]):not(:hover):not(#explode){background:#1b1b1a}
+ .pin{font-variant-numeric:tabular-nums;border:1px solid #f5d78e;box-shadow:0 0 0 5px #0002,0 3px 12px #0004}
+ canvas:active{cursor:grabbing}canvas:focus-visible{outline:3px solid #d4af37;outline-offset:-4px}
+ @media(prefers-reduced-motion:no-preference){canvas{animation:develop .45s ease-out} @keyframes develop{from{opacity:.2}}button{transition:background .2s,color .2s}}
+ </style>
+<main><section><canvas tabindex="0" aria-label="Orbit the house using arrow keys. Use plus or minus to zoom."></canvas><div id="status" role="status">Preparing the rooftop…</div>
+<footer><button aria-label="Rotate left" data-action="left">↶</button><button aria-label="Zoom out" data-action="out">−</button><button data-action="reset">Reset</button><button aria-label="Zoom in" data-action="in">+</button><button aria-label="Rotate right" data-action="right">↷</button></footer></section>
+<aside><small>Architectural visualisation</small><h1>Jaipur residence</h1><p>Explore an illustrative grid-connected home. Drag to orbit or use the camera controls.</p>
+<nav><button id="day" aria-pressed="true">Day</button><button id="night" aria-pressed="false">Night</button></nav>
+<label>Sunlight · <span id="level">85%</span><input id="light" type="range" value="85" min="0" max="100"></label>
+<output id="power" aria-live="polite"></output><p id="note">Illustrative output for a 5 kW array. The calculator uses 120 units/kW per month, equivalent to 600 units here. This slider illustrates instantaneous power.</p>
+<hr><small>Explore the system</small><nav id="parts"></nav><div id="info" aria-live="polite"></div><button id="flow">Pause flow</button>
+<details><summary>Inside a solar module</summary>
+<svg viewBox="0 0 255 128" role="img" aria-label="Exploded view of glass, encapsulated cells and a protective rear layer">
+<g stroke="#f5d78e" stroke-width=".8">
+<path d="M6 36 77 5 136 25 65 56Z" fill="#cee6ec" fill-opacity=".28"/>
+<path d="M6 68 77 37 136 57 65 88Z" fill="#244a69"/>
+<path d="M29 58 88 78M53 47 112 68M35 78 106 47" fill="none"/>
+<path d="M6 100 77 69 136 89 65 120Z" fill="#b2ada0"/>
+<path d="M136 25H149M136 57H149M136 89H149"/></g>
+<g fill="#faf8ed" font-size="12"><text x="154" y="29">Front glass</text><text x="154" y="61">Sealed cells</text><text x="154" y="93">Rear layer</text></g></svg>
+<p>Glass admits light. Encapsulant protects the cells. The rear layer may be a backsheet or glass, depending on the design.</p></details></aside></main>
+<script type="module">
+const status=document.querySelector('#status');
+try{
+ if(!document.querySelector('canvas').getContext('webgl2',{antialias:true}))throw Error();
+ const {mount}=await import('./scene.js');
+ mount();
+}catch{status.textContent='3D unavailable. Close this view to explore the labelled rooftop diagram.';document.querySelectorAll('button,input').forEach(b=>b.disabled=true)}
+</script></html>

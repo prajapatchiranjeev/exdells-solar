@@ -1,11 +1,9 @@
-import type { Metadata } from 'next';
+import {meta,PageGraph} from '@/lib/seo';
+
 import Link from 'next/link';
 
-export const metadata: Metadata = {
-  title: 'Website Terms and Conditions',
-  description: 'Terms for using EXDELLS website information, pricing references and solar estimate tools.',
-  alternates: { canonical: '/terms' },
-};
+export const metadata=meta('/terms','Website Terms and Conditions','Terms for using EXDELLS website information, pricing references and solar estimate tools.');
+
 
 const terms = [
   ['Website information', 'The pages on this site explain solar systems, project steps and general planning considerations. They are provided for information and do not replace a site survey, engineering design, written quotation or signed project agreement.'],
@@ -16,5 +14,5 @@ const terms = [
 ];
 
 export default function Terms() {
-  return <main><div className="title-band"><div className="wrap"><span className="eyebrow">Website information</span><h1 className="display">Clear terms for using <span className="gold">this website.</span></h1><p className="muted" style={{ maxWidth: 700 }}>These terms cover the information and tools published on the EXDELLS website. A project proposal or signed agreement sets the terms for any installation work.</p></div></div><section className="section"><div className="wrap policy-content">{terms.map(([title, text]) => <section key={title}><h2>{title}</h2><p className="muted">{text}</p></section>)}<p className="policy-updated">Last updated: 12 November 2026</p><Link className="text-link" href="/contact">Contact EXDELLS <span>→</span></Link></div></section></main>;
+  return <main><PageGraph path="/terms" name="Website Terms and Conditions"/><div className="title-band"><div className="wrap"><span className="eyebrow">Website information</span><h1 className="display">Clear terms for using <span className="gold">this website.</span></h1><p className="muted" style={{ maxWidth: 700 }}>These terms cover the information and tools published on the EXDELLS website. A project proposal or signed agreement sets the terms for any installation work.</p></div></div><section className="section"><div className="wrap policy-content">{terms.map(([title, text]) => <section key={title}><h2>{title}</h2><p className="muted">{text}</p></section>)}<p className="policy-updated">Last updated: 12 November 2026</p><Link className="text-link" href="/contact">Contact EXDELLS <span>→</span></Link></div></section></main>;
 }

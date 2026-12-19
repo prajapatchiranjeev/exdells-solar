@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Inside a photovoltaic module | EXDELLS</title>
+<style>
+@font-face{font-family:Space;src:url(/fonts/spacegrotesk.woff2)}
+*{box-sizing:border-box}body{margin:0;background:#0c0c0c;color:#f5f5f0;font:16px Space,system-ui}
+main{display:grid;grid-template-columns:1.8fr 1fr;align-items:center;min-height:100dvh}
+#scene{height:90dvh;position:relative;overflow:hidden}
+canvas{display:block;touch-action:none;cursor:grab;width:100%;height:100%}
+canvas:active{cursor:grabbing}
+aside{padding:54px 7% 36px 4%}small{color:#f5d78e;text-transform:uppercase;letter-spacing:.13em;font-size:11px}
+h1{font-size:clamp(30px,3.4vw,60px);margin:20px 0;font-weight:500;letter-spacing:-.05em;line-height:1}
+p{color:#d6d3cc;line-height:1.55;min-height:5em;max-width:35ch}
+button{background:transparent;font:inherit;font-size:14px;border:1px solid #716f69;padding:10px 15px;color:inherit;min-height:44px;cursor:pointer}
+button:focus-visible,canvas:focus-visible{outline:3px solid #f5d78e;outline-offset:-4px}
+button[aria-pressed=true],button:hover,#explode{background:#f5d78e;color:#121212;border-color:#f5d78e}
+.controls[hidden]{display:none}.controls{display:flex;gap:8px;flex-wrap:wrap;margin-block:20px}
+#tools[hidden]{display:none}#tools{display:flex;position:absolute;bottom:4%;width:100%;gap:8px;justify-content:center}
+.pin{position:absolute;transform:translate(-50%,-50%);border-radius:50%;background:#0a0a0a;color:#fff;border:1px solid #f5d78e;width:44px;height:44px;box-shadow:0 0 0 5px #0003;padding:0}
+#poster{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+#hint{display:block;margin-top:16px;color:#c3c0bc;letter-spacing:0;text-transform:none;font-size:13px}
+@media(max-width:800px){main{display:block}#scene{height:52svh;min-height:320px}aside{padding:10px 6% 26px}h1{margin:8px 0}p{font-size:14px;margin-top:0;min-height:4.6em}.controls{margin-block:14px}button{font-size:12px;padding:8px 12px}.pin{width:44px;height:44px}#tools{bottom:2%}}
+body{background:#101010}button:not(.pin):not([aria-pressed=true]):not(:hover):not(#explode){background:#1b1b1a}
+ .pin{font-variant-numeric:tabular-nums;border:1px solid #f5d78e;box-shadow:0 0 0 5px #0002,0 3px 12px #0004}
+ canvas:active{cursor:grabbing}canvas:focus-visible{outline:3px solid #d4af37;outline-offset:-4px}
+ @media(prefers-reduced-motion:no-preference){canvas{animation:develop .45s ease-out} @keyframes develop{from{opacity:.2}}button{transition:background .2s,color .2s}}
+ </style></head>
+<body><script>window.addEventListener('keydown',e=>{
+ if(e.key==='Escape')window.frameElement?.closest('dialog')?.close();
+});</script><main>
+<div id="scene"><img src="/energy/cell-768.webp" id="poster" alt="Glass, photovoltaic cells and aluminium frame detail">
+<div id="tools" hidden><button id="left" aria-label="Rotate left">←</button><button id="reset">Reset</button><button id="right" aria-label="Rotate right">→</button></div></div>
+<aside><small>EXDELLS / Module anatomy</small><h1>Layer by layer.</h1>
+<div class="controls" aria-label="Module layers" role="group"><button aria-pressed="true">01 Glass</button><button aria-pressed="false">02 Cells</button><button aria-pressed="false">03 Frame</button></div>
+<p id="detail" role="status">The transparent front sheet lets light reach the cells while shielding them from the weather.</p>
+<button id="explode" aria-pressed="false" hidden>Separate layers</button>
+<small id="hint">Loading 3D study… Use the layer buttons to explore the illustration.</small>
+
+<script type="module">import('./module.js').catch(()=>{document.getElementById('offline').hidden=false;document.querySelector('.controls').hidden=true;document.getElementById('hint').textContent='3D unavailable. Use the layer descriptions below.'})</script>
+<details id="offline" hidden><summary>Layer descriptions</summary>Glass protects the cells. Silicon cells convert light to direct current. The aluminium frame supports the module.</details></aside></main></body></html>

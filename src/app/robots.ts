@@ -1,1 +1,6 @@
-import type {MetadataRoute} from 'next';export default function robots():MetadataRoute.Robots{return {rules:{userAgent:'*',allow:'/',disallow:'/admin'},sitemap:`${process.env.NEXT_PUBLIC_SITE_URL||'https://www.exdells.com'}/sitemap.xml`}}
+import type {MetadataRoute} from 'next';
+import {origin,privatePreview} from '@/lib/seo';
+export default function robots():MetadataRoute.Robots{
+ if(privatePreview)return {rules:{userAgent:'*',disallow:'/'}};
+ return {rules:{userAgent:'*',allow:'/',disallow:['/admin','/api/']},sitemap:origin+'/sitemap.xml'};
+}

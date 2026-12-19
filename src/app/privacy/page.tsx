@@ -1,11 +1,9 @@
-import type { Metadata } from 'next';
+import {meta,PageGraph} from '@/lib/seo';
+
 import Link from 'next/link';
 
-export const metadata: Metadata = {
-  title: 'Privacy Policy',
-  description: 'How EXDELLS uses information submitted through its solar consultation forms and website.',
-  alternates: { canonical: '/privacy' },
-};
+export const metadata=meta('/privacy','Privacy Policy','How EXDELLS uses information submitted through its solar consultation forms and website.');
+
 
 const sections = [
   ['Information you submit', 'The consultation form asks for contact and project details such as your name, mobile number, email (optional), city, property type, electricity bill, approximate system size and message. You can leave optional fields blank. Please do not send passwords, payment details or other sensitive information through the enquiry form.'],
@@ -16,5 +14,5 @@ const sections = [
 ];
 
 export default function Privacy() {
-  return <main><div className="title-band"><div className="wrap"><span className="eyebrow">Website information</span><h1 className="display">Privacy, in <span className="gold">plain language.</span></h1><p className="muted" style={{ maxWidth: 700 }}>This notice describes the information collected when you use the EXDELLS website enquiry form and how it is used to respond to your request.</p></div></div><section className="section"><div className="wrap policy-content">{sections.map(([title, text]) => <section key={title}><h2>{title}</h2><p className="muted">{text}</p></section>)}<p className="policy-updated">Last updated: 12 November 2026</p><Link className="text-link" href="/contact">Contact EXDELLS <span>→</span></Link></div></section></main>;
+  return <main><PageGraph path="/privacy" name="Privacy Policy"/><div className="title-band"><div className="wrap"><span className="eyebrow">Website information</span><h1 className="display">Privacy, in <span className="gold">plain language.</span></h1><p className="muted" style={{ maxWidth: 700 }}>This notice describes the information collected when you use the EXDELLS website enquiry form and how it is used to respond to your request.</p></div></div><section className="section"><div className="wrap policy-content">{sections.map(([title, text]) => <section key={title}><h2>{title}</h2><p className="muted">{text}</p></section>)}<p className="policy-updated">Last updated: 12 November 2026</p><Link className="text-link" href="/contact">Contact EXDELLS <span>→</span></Link></div></section></main>;
 }

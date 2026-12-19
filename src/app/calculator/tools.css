@@ -1,0 +1,43 @@
+.assessment{background:#f5f5f0;color:#161916;padding:150px 0 80px;color-scheme:light;min-height:90vh}
+.assessment h1{font:500 clamp(44px,6vw,94px)/1 Space;letter-spacing:-.068em;margin:12px 0 27px}
+.assessment em{font:italic 1.08em Instrument;letter-spacing:-.04em}
+.assessment .choices,.assessment .questions,.assessment .tools{display:flex;flex-wrap:wrap;gap:8px}
+.assessment button,.assessment a{font-weight:700;font-size:13px}
+.assessment button{cursor:pointer;min-height:44px}
+.assessment .choices button,.assessment .questions button,.assessment .tools button{border:1px solid #93988e;padding:9px 17px}
+.assessment .choices button[aria-pressed=true],.assessment .tools button{background:#151c18;color:#f5d78e}
+.assessment .workbench{margin:22px 0;display:grid;grid-template-columns:1fr 1.12fr;border:1px solid #c5c8be}
+.assessment .controls,.assessment .readout{padding:clamp(18px,3vw,54px);min-width:0}
+.assessment .controls{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-content:start;gap:22px}
+.assessment label{font-size:13px;font-weight:700}
+.assessment :is(input,select,textarea){display:block;width:100%;min-width:0;border:0;border-bottom:1px solid #969b91;background:transparent;color:inherit;border-radius:0;padding:9px 0;min-height:44px;font-size:16px}
+.assessment input[type=range]{accent-color:#9e7717;padding:0;min-height:32px}
+.assessment p,.assessment details{font-size:14px;line-height:1.65}
+.assessment .span{grid-column:1/-1}
+.assessment .span button,.assessment .reset,.assessment details a{border-bottom:1px solid currentColor;justify-self:start}
+.assessment .readout{background:#12231e;color:#f5f5f0}
+.readout .kicker,.readout .amount{color:#f5d78e}
+.readout .amount{font:500 clamp(42px,5vw,82px)/1.12 Space;letter-spacing:-.06em;display:block}
+.readout p{color:#d1d7d1;margin:10px 0}
+.readout dl{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:18px 0}
+.readout dl div{border-top:1px solid #65726b;padding-top:10px}
+.readout dt{font-size:12px;color:#b9c7bd}
+.readout dd,.readout h2{font:500 clamp(20px,2vw,34px) Space;letter-spacing:-.045em}
+.season{display:flex;gap:4px;align-items:end}
+.season button{flex:1;color:#e5e9dd;min-width:0}
+.season i{display:block;background:#788c80;margin-bottom:5px;transform-origin:bottom}
+.season button[aria-pressed=true] i,.advisor button[aria-pressed=true]{background:#f5d78e!important;color:#151915!important}
+.assessment .tools{align-items:center;padding-bottom:25px}
+.assessment details{border-top:1px solid #c5c8be;padding:16px 0}
+.assessment summary{cursor:pointer;font-weight:700}
+.assessment details a{display:inline-block;margin:14px 20px 0 0}
+.assessment textarea{min-height:105px}
+.advisor .questions{margin:20px 0}
+.advisor form{display:flex}
+.advisor form button{width:48px;background:#f5d78e;color:#080808}
+.advisor blockquote{padding:16px;border-left:2px solid #d4af37;margin:20px 0;background:#20342d}
+.assessment .studio{color-scheme:dark}
+@media(prefers-reduced-motion:no-preference){.readout .amount,.advisor blockquote{animation:detail .25s ease-out}.season i{animation:grow .45s ease-out}@keyframes grow{from{transform:scaleY(.05)}}}
+@media(max-width:800px){.assessment .workbench{grid-template-columns:1fr}.assessment .controls{gap:14px}.assessment .choices button{padding-inline:9px;font-size:12px}.assessment .controls label{font-size:12px}.assessment{padding-top:125px}.assessment .tools button{flex:1}.readout dd{font-size:19px}}
+
+body:has(.assessment) .breadcrumb-wrap,body:has(.assessment) .breadcrumb-wrap a{color:#46564e}.assessment .controls .span{margin-top:0}.assessment .kicker{margin-bottom:5px}.assessment .readout svg{width:100%;margin-block:16px}

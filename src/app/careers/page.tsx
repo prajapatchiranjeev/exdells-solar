@@ -1,12 +1,10 @@
-import type { Metadata } from 'next';
+import {meta,PageGraph} from '@/lib/seo';
+
 import Link from 'next/link';
 import { ArrowRight, ArrowUpRight, BriefcaseBusiness, MapPin, Users, Wrench } from 'lucide-react';
 
-export const metadata: Metadata = {
-  title: 'Careers at EXDELLS | Build Solar Across Rajasthan',
-  description: 'Explore career paths in solar EPC at EXDELLS, from engineering and site execution to sales and customer engagement across Rajasthan.',
-  alternates: { canonical: '/careers' },
-};
+export const metadata=meta('/careers','Careers at EXDELLS | Build Solar Across Rajasthan','Explore career paths in solar EPC at EXDELLS, from engineering and site execution to sales and customer engagement across Rajasthan.');
+
 
 const roles = [
   { no: '01', team: 'Engineering & EPC', title: 'Solar Design Engineer', text: 'Help translate site conditions, energy use and electrical requirements into clear rooftop solar designs and project scopes.', fit: 'Electrical / solar design experience · Jaipur', icon: Wrench },
@@ -28,7 +26,7 @@ export default function CareersPage() {
   const body = encodeURIComponent('Hello EXDELLS team,\n\nI am interested in a career opportunity.\n\nRole: \nPreferred city: \nRelevant experience: \nPhone number: \n\nI have attached my resume.');
   const applyHref = `mailto:info@exdells.com?subject=${subject}&body=${body}`;
 
-  return <main className="careers-page">
+  return <main className="careers-page"><PageGraph path="/careers" name="Careers at EXDELLS"/>
     <section className="careers-hero">
       <div className="careers-hero-image" aria-hidden="true" />
       <div className="wrap careers-hero-content">

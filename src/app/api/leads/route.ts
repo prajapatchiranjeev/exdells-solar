@@ -1,1 +1,36 @@
-import {NextResponse} from 'next/server';import {z} from 'zod';import {db} from '@/lib/supabase';const schema=z.object({name:z.string().min(2).max(120),phone:z.string().regex(/^[6-9]\d{9}$/),email:z.string().email().optional().or(z.literal('')),city:z.string().min(1).max(120),state:z.string().optional(),customer_type:z.string().optional(),monthly_bill:z.coerce.number().min(0).optional(),capacity:z.string().max(80).optional(),message:z.string().max(3000).optional(),source:z.string().optional(),utm_source:z.string().optional(),utm_campaign:z.string().optional(),website:z.string().optional()});export async function POST(req:Request){try{const parsed=schema.safeParse(await req.json());if(!parsed.success)return NextResponse.json({error:'Please check the form fields and try again.'},{status:400});if(parsed.data.website)return NextResponse.json({ok:true});const client=db();if(!client)return NextResponse.json({error:'Lead storage is not configured yet. Please call or email the team.'},{status:503});const d=parsed.data;const {error}=await client.from('leads').insert({name:d.name,phone:d.phone,email:d.email||null,city:d.city,state:d.state||'Rajasthan',customer_type:d.customer_type,monthly_bill:d.monthly_bill,interested_capacity:d.capacity,message:d.message,source:d.source,utm_source:d.utm_source,utm_campaign:d.utm_campaign,status:'New'});if(error)throw error;return NextResponse.json({ok:true})}catch{return NextResponse.json({error:'We could not submit your request. Please try again shortly.'},{status:500})}}
+import { db } from '@/lib/supabase';
+import { submitLead } from '@/lib/submit-lead';
+import { createHmac,randomBytes } from 'node:crypto';
+
+const windows=new Map<string,{until:number;count:number}>();
+const salt=randomBytes(32);
+export async function POST(request:Request){
+ if(request.headers.get('sec-fetch-site')==='cross-site')return Response.json({error:'Cross-site submission refused.'},{status:403});
+ if(request.headers.get('content-type')?.split(';')[0].trim().toLowerCase()!=='application/json')return Response.json({error:'JSON required.'},{status:415});
+ if(Number(request.headers.get('content-length'))>32768)return Response.json({error:'Request too large.'},{status:413});
+ const reader=request.body?.getReader();
+ if(!reader)return Response.json({error:'Invalid request.'},{status:400});
+ const decoder=new TextDecoder();
+ let bytes=0,text='';
+ while(true){
+  const {done,value}=await reader.read();
+  if(done)break;
+  bytes+=value.byteLength;
+  if(bytes>32768){
+   await reader.cancel();
+   return Response.json({error:'Request too large.'},{status:413});
+  }
+  text+=decoder.decode(value,{stream:true});
+ }
+ text+=decoder.decode();
+ let phone='';
+ try{phone=String(JSON.parse(text)?.phone||'').trim()}catch{return Response.json({error:'Invalid request.'},{status:400})}
+ const key=createHmac('sha256',salt).update(phone).digest('hex');
+ const now=Date.now();
+ if(windows.size>=5000)for(const [k,v] of windows)if(v.until<=now)windows.delete(k);
+ const current=windows.get(key);
+ const bucket=current&&current.until>now?current:{until:now+60000,count:0};
+ if(++bucket.count>10||(!current&&windows.size>=5000))return Response.json({error:'Please wait a minute before retrying.'},{status:429,headers:{'Retry-After':'60'}});
+ windows.set(key,bucket);
+ return submitLead(new Request(request.url,{method:'POST',body:text}),db);
+}
